@@ -1,0 +1,20 @@
+Instructions de fabrication — Table d'appoint (hêtre)
+
+1. Préparation des pièces
+   - Découper les plateaux et montants selon la liste de coupe fournie (fichier CSV).
+   - Raboter et poncer toutes les faces visibles (grain 120, puis 180).
+
+2. Assemblage
+   - Percer les emplacements des connecteurs en laiton à la colonne.
+   - Assembler les modules sans colle pour vérifier l'alignement.
+   - Coller les tenons, serrer les vis inox sans excès.
+
+3. Finition
+   - Appliquer deux couches d'huile dure naturelle, temps de séchage 24 h entre chaque couche.
+   - Monter les connecteurs en laiton et vérifier la stabilité.
+
+4. Atelier recommandé
+   - Scie à ruban, raboteuse, perceuse à colonne, ponceuse.
+   - Niveau : Intermédiaire — séance d'initiation recommandée avant la première fabrication.
+
+— Make · Document de démonstration

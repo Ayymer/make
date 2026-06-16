@@ -1,26 +1,118 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --color-bistre: #442e22;
+  --color-bistre-light: #7c6c64;
+  --color-bistre-lightest: #eceae8;
+  --color-celeste-lighter: #f5f5f3;
+  --color-celeste-light: #deded7;
+  --color-neutral-darkest: #010101;
+  --color-neutral-light: #b2b2b2;
+  --color-neutral-lightest: #f2f2f2;
+  --color-foreground: #fafaf9;
+  --color-white: #ffffff;
+  --opacity-neutral-15: rgba(1, 1, 1, 0.15);
+  --opacity-neutral-60: rgba(1, 1, 1, 0.6);
+  --opacity-neutral-5: rgba(1, 1, 1, 0.05);
+  --opacity-white-5: rgba(255, 255, 255, 0.05);
+  --opacity-white-15: rgba(255, 255, 255, 0.15);
+  --opacity-white-60: rgba(255, 255, 255, 0.6);
+  --container-max: 1280px;
+  --container-narrow: 768px;
+  --section-padding-lg: 112px;
+  --section-padding-md: 80px;
+  --section-padding-sm: 48px;
+  --page-padding: 64px;
+  --radius: 2px;
+  --border-width: 1px;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-bistre: #442e22;
+  --color-bistre-light: #7c6c64;
+  --color-bistre-lightest: #eceae8;
+  --color-celeste-lighter: #f5f5f3;
+  --color-celeste-light: #deded7;
+  --color-neutral-darkest: #010101;
+  --color-neutral-light: #b2b2b2;
+  --color-neutral-lightest: #f2f2f2;
+  --color-foreground: #fafaf9;
+  --font-sans: var(--font-cinetype);
+  --radius-sm: 2px;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  min-width: 1280px;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-celeste-lighter);
+  color: var(--color-neutral-darkest);
+  font-family: var(--font-cinetype), system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.text-h2 {
+  font-size: 52px;
+  line-height: 1.2;
+  letter-spacing: -0.52px;
+}
+
+.text-h3 {
+  font-size: 44px;
+  line-height: 1.2;
+  letter-spacing: -0.44px;
+}
+
+.text-h4 {
+  font-size: 36px;
+  line-height: 1.3;
+  letter-spacing: -1px;
+}
+
+.text-h5 {
+  font-size: 28px;
+  line-height: 1.4;
+  letter-spacing: -0.28px;
+}
+
+.text-large {
+  font-size: 22px;
+  line-height: 1.5;
+}
+
+.text-medium {
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.text-tiny {
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.text-tagline {
+  font-size: 16px;
+  line-height: 1.5;
+  font-family: var(--font-cinetype-mono), monospace;
+  font-weight: 900;
+}
+
+.font-mono-label {
+  font-family: var(--font-cinetype-mono), monospace;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.font-light-label {
+  font-family: var(--font-cinetype-light), sans-serif;
+}
+
+.border-divider {
+  border-color: var(--color-celeste-light);
+}
+
+.border-divider-bistre {
+  border-color: var(--color-bistre);
 }

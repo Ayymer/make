@@ -1,0 +1,110 @@
+[
+  {
+    "id": "atelier-nantes",
+    "name": "Atelier du Filtre",
+    "city": "Nantes",
+    "address": "10 rue Flandres Dunkerque, Nantes 44100",
+    "phone": "+33 1 78 69 67 90",
+    "email": "contact@atelierdufiltre.fr",
+    "hours": [
+      "Lundi : 9h30 – 18h",
+      "Mardi : 9h30 – 18h",
+      "Mercredi : 9h30 – 18h",
+      "Jeudi : 9h30 – 20h",
+      "Vendredi : 9h30 – 18h",
+      "Samedi : 10h – 17h"
+    ],
+    "image": "/images/placeholders/workshop-1.jpg",
+    "description": "Atelier partagé de 400 m² au centre de Nantes. Bois, métal et céramique. Accompagnement par des artisans pour vos premiers pas en fabrication.",
+    "equipment": [
+      {
+        "name": "Scie à ruban",
+        "description": "Découpe de pièces jusqu'à 30 cm de hauteur."
+      },
+      {
+        "name": "Fraiseuse CNC",
+        "description": "Table 120 × 80 cm, idéale pour pièces de mobilier."
+      },
+      {
+        "name": "Tour à céramique",
+        "description": "2 tours disponibles, four de cuisson 900 °C."
+      },
+      {
+        "name": "Poste de soudure",
+        "description": "MIG et TIG pour acier et aluminium."
+      }
+    ]
+  },
+  {
+    "id": "fabrique-paris",
+    "name": "La Fabrique du Marais",
+    "city": "Paris",
+    "address": "42 rue des Archives, Paris 75003",
+    "phone": "+33 1 42 78 12 45",
+    "email": "bonjour@fabriquemarais.fr",
+    "hours": [
+      "Lundi : fermé",
+      "Mardi : 10h – 19h",
+      "Mercredi : 10h – 19h",
+      "Jeudi : 10h – 21h",
+      "Vendredi : 10h – 19h",
+      "Samedi : 11h – 18h"
+    ],
+    "image": "/images/placeholders/workshop-2.jpg",
+    "description": "Espace de fabrication ouvert aux créateurs et designers. Machines professionnelles et zone d'assemblage lumineuse.",
+    "equipment": [
+      {
+        "name": "Scie à format",
+        "description": "Découpe précise de panneaux et contreplaqués."
+      },
+      {
+        "name": "Défonceuse sur table",
+        "description": "Rainures, feuillures et assemblages."
+      },
+      {
+        "name": "Presse plieuse",
+        "description": "Pliage de tôle jusqu'à 2 mm."
+      },
+      {
+        "name": "Découpe laser",
+        "description": "Bois, acrylique et cuir — zone 60 × 40 cm."
+      }
+    ]
+  },
+  {
+    "id": "makers-lyon",
+    "name": "Makers Lyon",
+    "city": "Lyon",
+    "address": "15 quai Rambaud, Lyon 69002",
+    "phone": "+33 4 78 42 33 11",
+    "email": "hello@makerslyon.fr",
+    "hours": [
+      "Lundi : 9h – 18h",
+      "Mardi : 9h – 18h",
+      "Mercredi : 9h – 18h",
+      "Jeudi : 9h – 20h",
+      "Vendredi : 9h – 18h",
+      "Samedi : 10h – 16h"
+    ],
+    "image": "/images/placeholders/workshop-3.jpg",
+    "description": "Fab lab et atelier bois au bord du Rhône. Idéal pour les projets de mobilier et d'éclairage sur mesure.",
+    "equipment": [
+      {
+        "name": "Scie circulaire sur table",
+        "description": "Découpe de grandes pièces de bois massif."
+      },
+      {
+        "name": "Raboteuse-dégauchisseuse",
+        "description": "Préparation des planches avant assemblage."
+      },
+      {
+        "name": "Perceuse à colonne",
+        "description": "Perçages répétitifs et précis."
+      },
+      {
+        "name": "Ponceuse à bande",
+        "description": "Finition des surfaces avant traitement."
+      }
+    ]
+  }
+]

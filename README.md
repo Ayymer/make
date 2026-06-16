@@ -1,36 +1,60 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Make — Prototype
 
-## Getting Started
+Marketplace open source de designs à fabriquer en atelier. Prototype desktop pour projet de fin d'études.
 
-First, run the development server:
+**URL démo jury :** [https://make.aymericfremont.com](https://make.aymericfremont.com)
+
+## Stack
+
+- Next.js 16 + TypeScript + Tailwind CSS v4
+- GT Cinetype Trial (Regular, Mono, Light) — fichiers locaux
+- Données seed JSON + `localStorage` pour les réservations
+
+## Démarrage
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Ouvrir [http://localhost:3000](http://localhost:3000) (desktop ≥ 1280px).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Parcours démo
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. Accueil → **Parcourir nos designs**
+2. Catalogue → choisir un produit
+3. Page produit → sélectionner un atelier → **Réserver une séance d'initiation**
+4. Booking → confirmer date/heure
+5. Compte → design enregistré + téléchargement instructions
 
-## Learn More
+## Déploiement sur make.aymericfremont.com
 
-To learn more about Next.js, take a look at the following resources:
+### 1. Vercel
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npx vercel
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Connecter le dépôt GitHub à Vercel pour les déploiements automatiques.
 
-## Deploy on Vercel
+### 2. Sous-domaine DNS
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Dans le gestionnaire DNS de `aymericfremont.com` :
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+| Type | Nom | Valeur |
+|------|-----|--------|
+| CNAME | `make` | `cname.vercel-dns.com` |
+
+(Vercel peut afficher une valeur différente dans **Project → Settings → Domains** — utiliser celle indiquée.)
+
+### 3. Vercel — domaine custom
+
+1. Project → **Settings** → **Domains**
+2. Ajouter `make.aymericfremont.com`
+3. Attendre la propagation DNS (quelques minutes à 48 h)
+
+Pas de `basePath` Next.js nécessaire : le site est servi à la racine du sous-domaine.
+
+### Note
+
+`aymericfremont.com/make.fr` n'est pas une URL valide (`.fr` ressemble à un domaine). Utiliser `make.aymericfremont.com` ou `aymericfremont.com/make`.

@@ -1,0 +1,12 @@
+[
+  { "id": "slot-1", "workshopId": "atelier-nantes", "date": "2026-06-20", "time": "10:00", "available": true },
+  { "id": "slot-2", "workshopId": "atelier-nantes", "date": "2026-06-20", "time": "14:00", "available": true },
+  { "id": "slot-3", "workshopId": "atelier-nantes", "date": "2026-06-21", "time": "10:00", "available": true },
+  { "id": "slot-4", "workshopId": "atelier-nantes", "date": "2026-06-22", "time": "16:00", "available": true },
+  { "id": "slot-5", "workshopId": "fabrique-paris", "date": "2026-06-20", "time": "11:00", "available": true },
+  { "id": "slot-6", "workshopId": "fabrique-paris", "date": "2026-06-21", "time": "15:00", "available": true },
+  { "id": "slot-7", "workshopId": "fabrique-paris", "date": "2026-06-23", "time": "10:00", "available": true },
+  { "id": "slot-8", "workshopId": "makers-lyon", "date": "2026-06-20", "time": "09:30", "available": true },
+  { "id": "slot-9", "workshopId": "makers-lyon", "date": "2026-06-22", "time": "14:00", "available": true },
+  { "id": "slot-10", "workshopId": "makers-lyon", "date": "2026-06-24", "time": "11:00", "available": true }
+]

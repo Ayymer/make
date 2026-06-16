@@ -1,0 +1,50 @@
+[
+  {
+    "id": "gallery-1",
+    "image": "/images/community/gallery-1.png",
+    "workshop": "MakeICI",
+    "city": "Nantes",
+    "maker": "Amanda",
+    "title": "Bol en céramique"
+  },
+  {
+    "id": "gallery-2",
+    "image": "/images/community/gallery-2.png",
+    "workshop": "MakeICI",
+    "city": "Nantes",
+    "maker": "Amanda",
+    "title": "Verre texturé"
+  },
+  {
+    "id": "gallery-3",
+    "image": "/images/community/gallery-1.png",
+    "workshop": "Atelier du Filtre",
+    "city": "Nantes",
+    "maker": "Lucas",
+    "title": "Console en chêne"
+  },
+  {
+    "id": "gallery-4",
+    "image": "/images/community/gallery-2.png",
+    "workshop": "La Fabrique du Marais",
+    "city": "Paris",
+    "maker": "Sarah",
+    "title": "Suspension linéaire"
+  },
+  {
+    "id": "gallery-5",
+    "image": "/images/community/gallery-1.png",
+    "workshop": "Makers Lyon",
+    "city": "Lyon",
+    "maker": "Thomas",
+    "title": "Tabouret empilable"
+  },
+  {
+    "id": "gallery-6",
+    "image": "/images/community/gallery-2.png",
+    "workshop": "Atelier du Filtre",
+    "city": "Nantes",
+    "maker": "Élise",
+    "title": "Vase grès"
+  }
+]
