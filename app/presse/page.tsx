@@ -23,7 +23,7 @@ export default function PressPage() {
           {fr.press.mentions.map((mention) => (
             <div
               key={mention.title}
-              className="flex flex-col gap-1 border-t border-neutral-light pt-6"
+              className="flex flex-col gap-1 border-t border-divider pt-6"
             >
               <p className="text-tiny text-neutral-light">{mention.outlet} · {mention.date}</p>
               <p className="text-medium">{mention.title}</p>

@@ -10,7 +10,7 @@ export default function GaleriePage() {
         <div className="border-t border-bistre pt-1.5 w-full">
           <h1 className="text-h3">{fr.galerie.title}</h1>
         </div>
-        <p className="text-medium max-w-[768px]">{fr.galerie.subtitle}</p>
+        <p className="text-medium max-w-full lg:max-w-[768px]">{fr.galerie.subtitle}</p>
       </div>
       <CommunityGallery />
       <div className={`${PAGE_PADDING} pb-12`} />

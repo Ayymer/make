@@ -5,6 +5,21 @@ import { PlaceholderImage } from "@/components/ui/PlaceholderImage";
 
 const IMAGE_HEIGHT = 742;
 const IMAGE_GAP = 8;
+const LG_BREAKPOINT = 1024;
+
+function useIsDesktop() {
+  const [isDesktop, setIsDesktop] = useState(false);
+
+  useEffect(() => {
+    const mq = window.matchMedia(`(min-width: ${LG_BREAKPOINT}px)`);
+    setIsDesktop(mq.matches);
+    const onChange = () => setIsDesktop(mq.matches);
+    mq.addEventListener("change", onChange);
+    return () => mq.removeEventListener("change", onChange);
+  }, []);
+
+  return isDesktop;
+}
 
 interface ProductScrollSectionProps {
   imageCount: number;
@@ -15,6 +30,7 @@ export function ProductScrollSection({
   imageCount,
   children,
 }: ProductScrollSectionProps) {
+  const isDesktop = useIsDesktop();
   const sectionRef = useRef<HTMLDivElement>(null);
   const contentRef = useRef<HTMLDivElement>(null);
   const [translateY, setTranslateY] = useState(0);
@@ -27,6 +43,8 @@ export function ProductScrollSection({
   });
 
   useEffect(() => {
+    if (!isDesktop) return;
+
     function measure() {
       const header = document.querySelector("header");
       const headerHeight = header?.offsetHeight ?? 0;
@@ -58,9 +76,14 @@ export function ProductScrollSection({
       window.removeEventListener("resize", measure);
       observer.disconnect();
     };
-  }, [imageCount]);
+  }, [imageCount, isDesktop]);
 
   useEffect(() => {
+    if (!isDesktop) {
+      setTranslateY(0);
+      return;
+    }
+
     function onScroll() {
       if (!sectionRef.current || layout.scrollRange === 0) {
         setTranslateY(0);
@@ -76,7 +99,25 @@ export function ProductScrollSection({
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
-  }, [layout]);
+  }, [layout, isDesktop]);
+
+  if (!isDesktop) {
+    return (
+      <div className="flex flex-col gap-6 w-full">
+        <div className="flex flex-col gap-2 w-full">
+          {Array.from({ length: imageCount }).map((_, i) => (
+            <PlaceholderImage
+              key={i}
+              className="w-full aspect-[4/5] max-h-[480px]"
+              index={i}
+              alt={`Product image ${i + 1}`}
+            />
+          ))}
+        </div>
+        <div className="flex flex-col gap-12 w-full">{children}</div>
+      </div>
+    );
+  }
 
   return (
     <div

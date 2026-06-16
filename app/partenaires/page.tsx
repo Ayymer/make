@@ -11,7 +11,7 @@ export default function PartnersPage() {
       <div className="flex flex-col gap-12 w-full">
         <p className="text-medium max-w-[768px]">{fr.partners.intro}</p>
 
-        <div className="grid grid-cols-3 gap-3 w-full">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 w-full">
           {workshops.map((workshop, i) => (
             <Link
               key={workshop.id}
@@ -29,7 +29,7 @@ export default function PartnersPage() {
           ))}
         </div>
 
-        <div className="flex flex-col gap-4 border-t border-neutral-light pt-8 max-w-[768px]">
+        <div className="flex flex-col gap-4 border-t border-divider pt-8 max-w-full lg:max-w-[768px]">
           <h2 className="text-large">{fr.partners.becomePartner}</h2>
           <p className="text-medium">{fr.partners.becomePartnerText}</p>
           <Button variant="link" href="/contact" className="self-start">

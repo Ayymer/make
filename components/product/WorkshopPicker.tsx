@@ -62,7 +62,7 @@ export function WorkshopPicker({
                 isSelected && "bg-[var(--opacity-neutral-5)]"
               )}
             >
-              <div className="flex justify-between gap-6 items-start">
+              <div className="flex flex-col sm:flex-row justify-between gap-4 sm:gap-6 items-start">
                 <button
                   type="button"
                   onClick={() => setSelectedId(workshop.id)}
@@ -127,7 +127,7 @@ export function WorkshopPicker({
                 <Button
                   variant="link"
                   href={`/workshops/${workshop.id}?design=${designId}`}
-                  className="text-tagline text-neutral-darkest shrink-0 self-start"
+                  className="text-tagline text-neutral-darkest shrink-0 self-start sm:self-start mt-2 sm:mt-0"
                 >
                   {fr.product.learnMore}
                 </Button>

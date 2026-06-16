@@ -17,7 +17,7 @@ export default function AboutPage() {
           <h2 className="text-large">{fr.about.valuesTitle}</h2>
           <div className="flex flex-col gap-8">
             {fr.about.values.map((value) => (
-              <div key={value.title} className="flex flex-col gap-2 border-t border-neutral-light pt-6">
+              <div key={value.title} className="flex flex-col gap-2 border-t border-divider pt-6">
                 <h3 className="text-medium font-medium">{value.title}</h3>
                 <p className="text-medium text-neutral-light">{value.text}</p>
               </div>

@@ -8,6 +8,7 @@ import { PAGE_PADDING } from "@/lib/nav";
 import { comingSoonHref } from "@/lib/routes";
 import { MegaMenu } from "./MegaMenu";
 import { InfoMenu } from "./InfoMenu";
+import { MobileNavOverlay } from "./MobileNavOverlay";
 
 interface HeaderProps {
   overlay?: boolean;
@@ -16,6 +17,7 @@ interface HeaderProps {
 export function Header({ overlay = false }: HeaderProps) {
   const [shopOpen, setShopOpen] = useState(false);
   const [infoOpen, setInfoOpen] = useState(false);
+  const [mobileOpen, setMobileOpen] = useState(false);
   const [infoMenuLeft, setInfoMenuLeft] = useState(0);
   const headerRef = useRef<HTMLElement>(null);
   const panelRef = useRef<HTMLDivElement>(null);
@@ -61,78 +63,145 @@ export function Header({ overlay = false }: HeaderProps) {
   const linkMedium = cn(linkClass, "text-medium");
 
   return (
-    <header
-      ref={headerRef}
-      className={cn("w-full z-50", overlay ? "fixed top-0 left-0 right-0" : "relative")}
-    >
-      <div
-        ref={panelRef}
+    <>
+      <header
+        ref={headerRef}
         className={cn(
-          "transition-[background-color] duration-150",
-          menuOpen
-            ? "bg-bistre text-celeste-lighter"
-            : "bg-transparent text-neutral-darkest"
+          "w-full z-50",
+          overlay ? "fixed top-0 left-0 right-0" : "relative"
         )}
       >
+        {/* Mobile header */}
         <div
           className={cn(
-            PAGE_PADDING,
-            "flex items-center justify-between py-2"
+            "lg:hidden transition-[background-color] duration-150",
+            mobileOpen
+              ? "bg-bistre text-celeste-lighter"
+              : overlay
+                ? "bg-transparent text-white"
+                : "bg-celeste-lighter text-neutral-darkest"
           )}
         >
-          <Link
-            href="/"
+          <div
             className={cn(
-              linkClass,
-              "font-light-label text-[52px] leading-[1.2] tracking-[-0.52px]"
+              PAGE_PADDING,
+              "flex items-center justify-between py-2"
             )}
           >
-            {fr.brand}
-          </Link>
-
-          <nav className="flex items-center gap-8">
+            <Link
+              href="/"
+              className={cn(
+                linkClass,
+                "font-light-label text-[32px] leading-[1.2] tracking-[-0.32px]",
+                overlay && !mobileOpen && "text-white"
+              )}
+            >
+              {fr.brand}
+            </Link>
             <button
               type="button"
-              onClick={() => {
-                setInfoOpen(false);
-                setShopOpen((open) => !open);
-              }}
-              className={cn(linkLarge, "bg-transparent border-0 cursor-pointer p-0")}
-              aria-expanded={shopOpen}
+              onClick={() => setMobileOpen(true)}
+              className={cn(
+                "bg-transparent border-0 cursor-pointer p-2 text-large",
+                overlay && !mobileOpen && "text-white"
+              )}
+              aria-label="Ouvrir le menu"
+              aria-expanded={mobileOpen}
             >
-              {fr.nav.shop}
+              Menu
             </button>
-            <Link href={comingSoonHref("Collections")} className={linkLarge}>
-              {fr.nav.collections}
-            </Link>
-            <Link href="/partenaires" className={linkLarge}>
-              {fr.nav.workshops}
-            </Link>
-          </nav>
-
-          <div className="flex items-center gap-8">
-            <button
-              ref={infoBtnRef}
-              type="button"
-              onClick={() => {
-                setShopOpen(false);
-                setInfoOpen((open) => !open);
-              }}
-              className={cn(linkMedium, "bg-transparent border-0 cursor-pointer p-0")}
-              aria-expanded={infoOpen}
-            >
-              {fr.nav.info}
-            </button>
-            <Link href="/account" className={linkMedium}>
-              {fr.nav.signIn}
-            </Link>
-            <span className={linkMedium}>{fr.nav.cart} (0)</span>
           </div>
         </div>
 
-        {shopOpen && <div className="animate-menu-in"><MegaMenu /></div>}
-        {infoOpen && <div className="animate-menu-in"><InfoMenu alignLeft={infoMenuLeft} /></div>}
-      </div>
-    </header>
+        {/* Desktop header */}
+        <div
+          ref={panelRef}
+          className={cn(
+            "hidden lg:block transition-[background-color] duration-150",
+            menuOpen
+              ? "bg-bistre text-celeste-lighter"
+              : "bg-transparent text-neutral-darkest"
+          )}
+        >
+          <div
+            className={cn(
+              PAGE_PADDING,
+              "flex items-center justify-between py-2"
+            )}
+          >
+            <Link
+              href="/"
+              className={cn(
+                linkClass,
+                "font-light-label text-[52px] leading-[1.2] tracking-[-0.52px]"
+              )}
+            >
+              {fr.brand}
+            </Link>
+
+            <nav className="flex items-center gap-8">
+              <button
+                type="button"
+                onClick={() => {
+                  setInfoOpen(false);
+                  setShopOpen((open) => !open);
+                }}
+                className={cn(
+                  linkLarge,
+                  "bg-transparent border-0 cursor-pointer p-0"
+                )}
+                aria-expanded={shopOpen}
+              >
+                {fr.nav.shop}
+              </button>
+              <Link href={comingSoonHref("Collections")} className={linkLarge}>
+                {fr.nav.collections}
+              </Link>
+              <Link href="/partenaires" className={linkLarge}>
+                {fr.nav.workshops}
+              </Link>
+            </nav>
+
+            <div className="flex items-center gap-8">
+              <button
+                ref={infoBtnRef}
+                type="button"
+                onClick={() => {
+                  setShopOpen(false);
+                  setInfoOpen((open) => !open);
+                }}
+                className={cn(
+                  linkMedium,
+                  "bg-transparent border-0 cursor-pointer p-0"
+                )}
+                aria-expanded={infoOpen}
+              >
+                {fr.nav.info}
+              </button>
+              <Link href="/account" className={linkMedium}>
+                {fr.nav.signIn}
+              </Link>
+              <span className={linkMedium}>{fr.nav.cart} (0)</span>
+            </div>
+          </div>
+
+          {shopOpen && (
+            <div className="animate-menu-in">
+              <MegaMenu />
+            </div>
+          )}
+          {infoOpen && (
+            <div className="animate-menu-in">
+              <InfoMenu alignLeft={infoMenuLeft} />
+            </div>
+          )}
+        </div>
+      </header>
+
+      <MobileNavOverlay
+        open={mobileOpen}
+        onClose={() => setMobileOpen(false)}
+      />
+    </>
   );
 }

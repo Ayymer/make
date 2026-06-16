@@ -19,7 +19,7 @@ export default function AccountPage() {
 
   return (
     <PageShell>
-      <div className={`${PAGE_PADDING} py-20 w-full flex flex-col gap-16`}>
+      <div className={`${PAGE_PADDING} py-12 lg:py-20 w-full flex flex-col gap-12 lg:gap-16`}>
         <div className="border-t border-bistre pt-1.5 w-full">
           <h1 className="text-h3">{fr.account.title}</h1>
         </div>
@@ -42,10 +42,10 @@ export default function AccountPage() {
               return (
                 <div
                   key={entry.bookingId}
-                  className="border border-[var(--opacity-neutral-15)] rounded-[2px] p-8 flex gap-8 bg-celeste-lighter"
+                  className="border border-[var(--opacity-neutral-15)] rounded-[2px] p-6 lg:p-8 flex flex-col sm:flex-row gap-6 lg:gap-8 bg-celeste-lighter"
                 >
                   <PlaceholderImage
-                    className="w-[200px] h-[200px] shrink-0"
+                    className="w-full sm:w-[200px] h-[200px] shrink-0"
                     index={0}
                     alt={design.name}
                   />

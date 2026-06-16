@@ -10,6 +10,7 @@ import { FilterDropdown } from "@/components/catalogue/FilterDropdown";
 import { designs } from "@/lib/data";
 import { fr } from "@/lib/content/fr";
 import { PAGE_PADDING } from "@/lib/nav";
+import { cn } from "@/lib/utils";
 
 export function CatalogueContent() {
   const searchParams = useSearchParams();
@@ -17,6 +18,7 @@ export function CatalogueContent() {
   const subParam = searchParams.get("sub");
 
   const [category, setCategory] = useState(fr.catalogue.all);
+  const [filtersOpen, setFiltersOpen] = useState(false);
 
   useEffect(() => {
     if (catParam) {
@@ -39,8 +41,23 @@ export function CatalogueContent() {
 
   return (
     <PageShell>
-      <div className={`${PAGE_PADDING} py-12 w-full flex gap-3`}>
-        <aside className="w-[300px] shrink-0 pt-8 flex flex-col gap-12">
+      <div className={`${PAGE_PADDING} py-8 lg:py-12 w-full flex flex-col lg:flex-row gap-6 lg:gap-3`}>
+        {/* Mobile filters toggle */}
+        <button
+          type="button"
+          onClick={() => setFiltersOpen((o) => !o)}
+          className="lg:hidden text-large bg-transparent border border-bistre rounded-[2px] px-4 py-2 cursor-pointer text-left w-full"
+          aria-expanded={filtersOpen}
+        >
+          {filtersOpen ? "Masquer les filtres" : "Filtres et catégories"}
+        </button>
+
+        <aside
+          className={cn(
+            "w-full lg:w-[300px] shrink-0 lg:pt-8 flex flex-col gap-12",
+            filtersOpen ? "flex" : "hidden lg:flex"
+          )}
+        >
           <div className="flex flex-col gap-1 border-t border-bistre pt-1.5">
             <Link
               href="/catalogue"
@@ -61,10 +78,10 @@ export function CatalogueContent() {
           />
         </aside>
 
-        <div className="flex-1 min-w-0 flex flex-col gap-12 pt-8">
+        <div className="flex-1 min-w-0 flex flex-col gap-8 lg:gap-12 lg:pt-8">
           <FilterDropdown title={fr.catalogue.title} />
 
-          <div className="grid grid-cols-4 gap-3 w-full">
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 w-full">
             {filtered.map((design, i) => (
               <ProductCard key={design.id} design={design} index={i} className="w-full" />
             ))}

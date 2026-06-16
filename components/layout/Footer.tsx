@@ -8,12 +8,12 @@ export function Footer() {
   return (
     <footer className="bg-bistre text-celeste-lighter w-full">
       <div className={`${PAGE_PADDING} pt-12 flex flex-col gap-12`}>
-        <div className="grid grid-cols-2 gap-3">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-3">
           <div className="border-t border-celeste-light pt-1.5">
             <p className="text-h3 text-celeste-light">{fr.brand}</p>
           </div>
           <div className="border-t border-celeste-light pt-1.5">
-            <div className="flex gap-1 justify-between">
+            <div className="flex flex-col sm:flex-row gap-6 sm:gap-1 sm:justify-between">
               <div className="flex flex-col gap-8">
                 <div className="flex flex-col gap-1">
                   <p className="text-medium">{fr.footer.email}</p>
@@ -22,19 +22,19 @@ export function Footer() {
                 <p className="text-medium">{fr.footer.social}</p>
               </div>
               <div
-                className="size-[388px] shrink-0 rounded-[2px] bg-celeste-light/30"
+                className="hidden sm:block size-[200px] lg:size-[388px] shrink-0 rounded-[2px] bg-celeste-light/30"
                 aria-hidden
               />
             </div>
           </div>
         </div>
 
-        <div className="grid grid-cols-2 gap-3">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-3">
           <div className="border-t border-celeste-light pt-1.5">
             <div className="flex flex-col gap-8 max-w-[504px]">
               <p className="text-medium">{fr.footer.newsletter}</p>
               <div className="flex flex-col gap-3 max-w-[500px]">
-                <div className="flex gap-4">
+                <div className="flex flex-col sm:flex-row gap-4">
                   <Input
                     dark
                     placeholder={fr.footer.emailPlaceholder}
@@ -52,7 +52,7 @@ export function Footer() {
             </div>
           </div>
 
-          <div className="grid grid-cols-3 gap-3">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
             {[
               { title: fr.footer.shop, links: fr.footer.shopLinks },
               { title: fr.footer.info, links: fr.footer.infoLinks },
@@ -80,7 +80,7 @@ export function Footer() {
         </div>
 
         <div className="border-t border-celeste-light py-1.5">
-          <div className="grid grid-cols-2">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
             <p className="text-base">{fr.footer.copyright}</p>
             <Link
               href="/coming-soon?from=Crédits"

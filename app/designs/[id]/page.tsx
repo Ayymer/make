@@ -33,7 +33,7 @@ export default async function DesignPage({
 
   return (
     <PageShell>
-      <div className={`${PAGE_PADDING} py-20 w-full flex flex-col gap-12`}>
+      <div className={`${PAGE_PADDING} py-12 lg:py-20 w-full flex flex-col gap-12`}>
         <ProductScrollSection imageCount={design.images.length}>
           <div className="flex flex-col gap-12 py-8 pb-12">
             <Breadcrumb items={getProductBreadcrumbs(design)} />
@@ -51,7 +51,7 @@ export default async function DesignPage({
               filesIncluded={design.filesIncluded}
             />
           </div>
-          <div className="border-t border-neutral-light pt-6 w-full">
+          <div className="border-t border-divider pt-6 w-full">
             <WorkshopPicker workshops={workshops} designId={design.id} />
           </div>
         </ProductScrollSection>
@@ -62,7 +62,7 @@ export default async function DesignPage({
 
         <section className="flex flex-col gap-12">
           <h2 className="text-h2">{fr.product.relatedTitle}</h2>
-          <div className="flex gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:flex lg:gap-6 gap-6">
             {related.map((d, i) => (
               <div key={d.id} className="flex-1 min-w-0">
                 <ProductCard design={d} index={i + 3} className="w-full" />

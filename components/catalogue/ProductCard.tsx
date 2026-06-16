@@ -14,7 +14,7 @@ export function ProductCard({ design, index = 0, className }: ProductCardProps) 
     <Link
       href={`/designs/${design.id}`}
       className={cn(
-        "group flex flex-col gap-1 w-[261px] no-underline text-neutral-darkest",
+        "group flex flex-col gap-1 w-full max-w-full no-underline text-neutral-darkest",
         className
       )}
     >

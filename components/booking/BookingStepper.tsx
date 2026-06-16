@@ -47,10 +47,10 @@ export function BookingStepper({ designId, workshopId }: BookingStepperProps) {
   }
 
   return (
-    <div className="max-w-[800px] mx-auto py-16 px-6 flex flex-col gap-12">
+    <div className="max-w-[800px] mx-auto py-8 lg:py-16 px-6 flex flex-col gap-8 lg:gap-12">
       <h1 className="text-h3">{fr.booking.title}</h1>
 
-      <div className="flex gap-8">
+      <div className="flex flex-wrap gap-4 lg:gap-8">
         {steps.map((label, i) => (
           <button
             key={label}
@@ -73,7 +73,7 @@ export function BookingStepper({ designId, workshopId }: BookingStepperProps) {
       {step === 0 && (
         <div className="flex flex-col gap-6">
           <p className="text-h5">{fr.booking.summary}</p>
-          <div className="grid grid-cols-3 gap-8 text-medium">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 text-medium">
             <div>
               <p className="text-tiny text-bistre-light mb-1">{fr.booking.design}</p>
               <p>{design.name}</p>
@@ -127,7 +127,7 @@ export function BookingStepper({ designId, workshopId }: BookingStepperProps) {
               </button>
             ))}
           </div>
-          <div className="flex gap-4">
+          <div className="flex flex-col sm:flex-row gap-4">
             <Button variant="outline" onClick={() => setStep(0)}>
               {fr.booking.back}
             </Button>
@@ -151,7 +151,7 @@ export function BookingStepper({ designId, workshopId }: BookingStepperProps) {
               {fr.booking.tarif} · {priceLabel}
             </p>
           </div>
-          <div className="flex gap-4">
+          <div className="flex flex-col sm:flex-row gap-4">
             <Button variant="outline" onClick={() => setStep(1)}>
               {fr.booking.back}
             </Button>

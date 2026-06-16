@@ -66,8 +66,8 @@ export function ProductTabs({
   const machinesList = splitList(machines);
 
   return (
-    <div className="flex gap-12 items-start w-full">
-      <div className="flex flex-col gap-2 items-start shrink-0">
+    <div className="flex flex-col sm:flex-row gap-6 sm:gap-12 items-start w-full">
+      <div className="flex flex-row sm:flex-col gap-4 sm:gap-2 items-start shrink-0 overflow-x-auto w-full sm:w-auto pb-2 sm:pb-0">
         {tabs.map((t) => {
           const isActive = tab === t.key;
 
@@ -99,7 +99,7 @@ export function ProductTabs({
 
       <div
         key={tab}
-        className="text-medium text-neutral-darkest max-w-[480px] leading-normal animate-fade-in"
+        className="text-medium text-neutral-darkest max-w-full lg:max-w-[480px] leading-normal animate-fade-in flex-1 min-w-0"
       >
         {tab === "description" && <p>{description}</p>}
 

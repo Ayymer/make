@@ -37,7 +37,7 @@ export function CommunityGalleryOverlay({
 
   return (
     <div
-      className="fixed inset-0 z-[100] flex items-start justify-center p-6 pt-20"
+      className="fixed inset-0 z-[100] flex items-start justify-center p-4 sm:p-6 pt-16 sm:pt-20"
       role="dialog"
       aria-modal="true"
       aria-label={fr.galerie.title}
@@ -49,7 +49,7 @@ export function CommunityGalleryOverlay({
         onClick={onClose}
       />
       <div
-        className="relative w-full max-w-[1200px] max-h-[calc(100vh-6rem)] overflow-y-auto bg-celeste-lighter rounded-[2px] p-8 flex flex-col gap-8"
+        className="relative w-full max-w-[1200px] max-h-[calc(100vh-4rem)] sm:max-h-[calc(100vh-6rem)] overflow-y-auto bg-celeste-lighter rounded-[2px] p-4 sm:p-8 flex flex-col gap-6 sm:gap-8"
       >
         <div className="flex items-start justify-between gap-6">
           <div className="flex flex-col gap-2">
@@ -65,7 +65,7 @@ export function CommunityGalleryOverlay({
           </button>
         </div>
 
-        <div className="grid grid-cols-3 gap-3 w-full">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 w-full">
           {items.map((item) => (
             <div key={item.id} className="flex flex-col gap-2 items-start">
               <div className="relative aspect-[4/5] w-full overflow-hidden rounded-[2px]">
@@ -103,11 +103,14 @@ export function ProductCommunityGallery({ items }: ProductCommunityGalleryProps)
       <section className="flex flex-col gap-12 w-full">
         <CommunitySectionTitle />
 
-        <div className="flex gap-20 items-start w-full">
-          <div className="flex gap-3 items-start">
+        <div className="flex flex-col lg:flex-row gap-8 lg:gap-20 items-start w-full">
+          <div className="flex flex-col sm:flex-row gap-3 items-start w-full lg:w-auto">
             {preview.map((item) => (
-              <div key={item.id} className="flex flex-col items-start gap-2 w-[420px] shrink-0">
-                <div className="relative h-[440px] w-full overflow-hidden rounded-[2px]">
+              <div
+                key={item.id}
+                className="flex flex-col items-start gap-2 w-full sm:w-[calc(50%-6px)] lg:w-[420px] shrink-0"
+              >
+                <div className="relative h-[320px] sm:h-[400px] lg:h-[440px] w-full overflow-hidden rounded-[2px]">
                   <img
                     src={item.image}
                     alt={item.title}
@@ -120,7 +123,7 @@ export function ProductCommunityGallery({ items }: ProductCommunityGalleryProps)
           </div>
 
           {items.length > preview.length && (
-            <div className="flex h-[440px] items-center shrink-0">
+            <div className="flex lg:h-[440px] items-center shrink-0">
               <Button
                 variant="link"
                 type="button"
