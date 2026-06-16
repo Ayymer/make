@@ -32,19 +32,22 @@ export default async function WorkshopPage({
             <h1 className="text-h5">{workshop.name}</h1>
 
             <div className="grid grid-cols-1 sm:grid-cols-[96px_1fr] gap-4 sm:gap-12 items-center">
-              <p className="text-tiny text-neutral-light uppercase sm:text-center">
+              <p className="font-light-label text-medium text-bistre-light sm:text-center">
                 {fr.workshop.label}
               </p>
-              <p className="text-tiny text-neutral-darkest max-w-full lg:max-w-[333px]">
+              <p className="text-medium text-neutral-darkest max-w-full lg:max-w-[333px]">
                 {workshop.description}
               </p>
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-[96px_1fr] gap-4 sm:gap-12 items-center">
-              <p className="hidden sm:block text-tiny text-transparent uppercase sm:text-center" aria-hidden>
+              <p
+                className="hidden sm:block font-light-label text-medium text-transparent sm:text-center"
+                aria-hidden
+              >
                 —
               </p>
-              <div className="flex flex-col gap-3 text-tiny text-neutral-darkest">
+              <div className="flex flex-col gap-3 text-medium text-neutral-darkest">
                 <p>{workshop.address}</p>
                 <p>{workshop.phone}</p>
                 <a href={`mailto:${workshop.email}`} className="underline">
@@ -54,10 +57,13 @@ export default async function WorkshopPage({
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-[96px_1fr] gap-4 sm:gap-12 items-center">
-              <p className="hidden sm:block text-tiny text-transparent uppercase sm:text-center" aria-hidden>
+              <p
+                className="hidden sm:block font-light-label text-medium text-transparent sm:text-center"
+                aria-hidden
+              >
                 —
               </p>
-              <div className="text-tiny text-neutral-darkest">
+              <div className="text-medium text-neutral-darkest">
                 <p>{fr.workshop.hoursTitle}</p>
                 {workshop.hours.map((h) => (
                   <p key={h}>{h}</p>
