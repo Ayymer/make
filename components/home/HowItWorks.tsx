@@ -28,13 +28,14 @@ const tableHeaderLabel =
 
 export function HowItWorks() {
   return (
-    <section className={`${PAGE_PADDING} py-12 flex flex-col gap-16 bg-celeste-lighter w-full`}>
-      <div className="w-full flex flex-col gap-2.5">
-        <p className="font-light-label text-medium">{fr.home.howItWorksTag}</p>
-        <h2 className="text-h5 whitespace-pre-line">{fr.home.howItWorksTitle}</h2>
-      </div>
+    <section className={`${PAGE_PADDING} pb-12 w-full`}>
+      <div className="w-full border-t border-divider pt-1.5 flex flex-col gap-16">
+        <div className="w-full flex flex-col gap-2.5">
+          <p className="font-light-label text-medium">{fr.home.howItWorksTag}</p>
+          <h2 className="text-h5 whitespace-pre-line">{fr.home.howItWorksTitle}</h2>
+        </div>
 
-      <div className="w-full flex flex-col">
+        <div className="w-full flex flex-col">
         {steps.map((step) => (
           <div key={step.num} className="flex flex-col w-full">
             <div className="flex w-full gap-3 border-b border-black">
@@ -76,6 +77,7 @@ export function HowItWorks() {
             </div>
           </div>
         ))}
+        </div>
       </div>
     </section>
   );
