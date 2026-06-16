@@ -27,12 +27,12 @@ export default async function WorkshopPage({
   return (
     <PageShell>
       <div className={`${PAGE_PADDING} py-12 lg:py-20 w-full flex flex-col gap-12`}>
-        <div className="flex flex-col lg:flex-row justify-between gap-8 lg:gap-6 items-start w-full">
+        <div className="flex flex-col lg:flex-row justify-between gap-8 lg:gap-6 items-start lg:items-center w-full">
           <div className="flex-1 min-w-0 flex flex-col gap-12 lg:gap-20 py-4 lg:py-8 order-2 lg:order-1">
             <h1 className="text-h5">{workshop.name}</h1>
 
-            <div className="flex flex-col sm:flex-row gap-4 sm:gap-12">
-              <p className="text-tiny text-neutral-light uppercase shrink-0">
+            <div className="grid grid-cols-1 sm:grid-cols-[96px_1fr] gap-4 sm:gap-12 items-center">
+              <p className="text-tiny text-neutral-light uppercase sm:text-center">
                 {fr.workshop.label}
               </p>
               <p className="text-tiny text-neutral-darkest max-w-full lg:max-w-[333px]">
@@ -40,8 +40,10 @@ export default async function WorkshopPage({
               </p>
             </div>
 
-            <div className="flex flex-col sm:flex-row gap-4 sm:gap-12">
-              <p className="text-tiny text-transparent uppercase shrink-0 hidden sm:block">—</p>
+            <div className="grid grid-cols-1 sm:grid-cols-[96px_1fr] gap-4 sm:gap-12 items-center">
+              <p className="hidden sm:block text-tiny text-transparent uppercase sm:text-center" aria-hidden>
+                —
+              </p>
               <div className="flex flex-col gap-3 text-tiny text-neutral-darkest">
                 <p>{workshop.address}</p>
                 <p>{workshop.phone}</p>
@@ -51,8 +53,10 @@ export default async function WorkshopPage({
               </div>
             </div>
 
-            <div className="flex flex-col sm:flex-row gap-4 sm:gap-12">
-              <p className="text-tiny text-transparent uppercase shrink-0 hidden sm:block">—</p>
+            <div className="grid grid-cols-1 sm:grid-cols-[96px_1fr] gap-4 sm:gap-12 items-center">
+              <p className="hidden sm:block text-tiny text-transparent uppercase sm:text-center" aria-hidden>
+                —
+              </p>
               <div className="text-tiny text-neutral-darkest">
                 <p>{fr.workshop.hoursTitle}</p>
                 {workshop.hours.map((h) => (
@@ -68,23 +72,24 @@ export default async function WorkshopPage({
 
           <PlaceholderImage
             className="w-full lg:w-[694px] aspect-[4/5] lg:aspect-auto lg:h-[742px] shrink-0 order-1 lg:order-2"
+            src={workshop.image}
             index={1}
             alt={workshop.name}
           />
         </div>
 
-        <section className="border-t border-divider pt-8 flex flex-col lg:flex-row gap-8 lg:gap-16 w-full">
-          <div className="shrink-0">
+        <section className="border-t border-divider pt-8 flex flex-col lg:flex-row gap-8 lg:gap-16 w-full items-start lg:items-center">
+          <div className="shrink-0 lg:w-[400px]">
             <h2 className="text-h5 max-w-full lg:max-w-[400px]">
               {fr.workshop.equipmentTitle}
             </h2>
           </div>
-          <div className="flex-1 lg:pt-8">
+          <div className="flex-1 min-w-0">
             <EquipmentList equipment={workshop.equipment} />
           </div>
         </section>
 
-        <PlaceholderImage className="w-full aspect-[2/1]" index={3} alt="Workshop" />
+        <PlaceholderImage className="w-full aspect-[2/1]" src="/images/workshops/makers-lyon.jpg" index={3} alt="Workshop" />
 
         <div className="flex justify-center">
           <Button variant="primary" href={bookingHref}>

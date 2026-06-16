@@ -34,8 +34,8 @@ export default async function DesignPage({
   return (
     <PageShell>
       <div className={`${PAGE_PADDING} py-12 lg:py-20 w-full flex flex-col gap-12`}>
-        <ProductScrollSection imageCount={design.images.length}>
-          <div className="flex flex-col gap-12 py-8 pb-12">
+        <ProductScrollSection images={design.images}>
+          <div className="flex flex-col gap-12 pb-12">
             <Breadcrumb items={getProductBreadcrumbs(design)} />
             <div className="flex flex-col gap-2">
               <h1 className="text-h5">{design.name}</h1>

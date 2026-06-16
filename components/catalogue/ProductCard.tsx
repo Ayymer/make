@@ -21,6 +21,7 @@ export function ProductCard({ design, index = 0, className }: ProductCardProps) 
       <div className="overflow-hidden rounded-[2px]">
         <PlaceholderImage
           className="h-[240px] w-full transition-transform duration-500 ease-out group-hover:scale-[1.03]"
+          src={design.images[0]}
           index={index}
           alt={design.name}
         />

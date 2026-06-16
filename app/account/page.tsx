@@ -46,6 +46,7 @@ export default function AccountPage() {
                 >
                   <PlaceholderImage
                     className="w-full sm:w-[200px] h-[200px] shrink-0"
+                    src={design.images[0]}
                     index={0}
                     alt={design.name}
                   />

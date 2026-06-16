@@ -32,6 +32,7 @@ export function MegaMenu() {
             <p className="font-mono-label text-celeste-lighter">{fr.nav.featured}</p>
             <PlaceholderImage
               className="w-[285px] h-[358px] mt-1"
+              src={featuredDesign.images[0]}
               index={0}
               alt={featuredDesign.name}
             />

@@ -7,19 +7,19 @@ const steps = [
     num: "1.",
     title: fr.home.step1Title,
     text: fr.home.step1Text,
-    imageIndex: 1,
+    image: "/images/people/formation.jpg",
   },
   {
     num: "2.",
     title: fr.home.step2Title,
     text: fr.home.step2Text,
-    imageIndex: 2,
+    image: "/images/people/workshop-scene.jpg",
   },
   {
     num: "3.",
     title: fr.home.step3Title,
     text: fr.home.step3Text,
-    imageIndex: 3,
+    image: "/images/people/furniture-assembly.jpg",
   },
 ];
 
@@ -61,7 +61,7 @@ export function HowItWorks() {
                 <p className="text-medium">{step.text}</p>
                 <PlaceholderImage
                   className="w-full aspect-[350/302]"
-                  index={step.imageIndex}
+                  src={step.image}
                   alt={step.title}
                 />
               </div>
@@ -80,7 +80,7 @@ export function HowItWorks() {
                 <div className="w-[350px] shrink-0 pt-2.5">
                   <PlaceholderImage
                     className="w-[350px] h-[302px]"
-                    index={step.imageIndex}
+                    src={step.image}
                     alt={step.title}
                   />
                 </div>

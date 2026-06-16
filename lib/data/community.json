@@ -2,7 +2,7 @@
   {
     "id": "gallery-1",
     "designId": "beside-table",
-    "image": "/images/community/gallery-1.png",
+    "image": "/images/community/gallery-1.webp",
     "workshop": "MakeICI",
     "city": "Nantes",
     "maker": "Amanda",
@@ -11,7 +11,7 @@
   {
     "id": "gallery-2",
     "designId": "beside-table",
-    "image": "/images/community/gallery-2.png",
+    "image": "/images/community/gallery-2.webp",
     "workshop": "MakeICI",
     "city": "Nantes",
     "maker": "Amanda",
@@ -20,7 +20,7 @@
   {
     "id": "gallery-3",
     "designId": "beside-table",
-    "image": "/images/community/gallery-1.png",
+    "image": "/images/community/gallery-7.jpg",
     "workshop": "Atelier du Filtre",
     "city": "Nantes",
     "maker": "Lucas",
@@ -29,7 +29,7 @@
   {
     "id": "gallery-4",
     "designId": "beside-table",
-    "image": "/images/community/gallery-2.png",
+    "image": "/images/community/gallery-4.webp",
     "workshop": "La Fabrique du Marais",
     "city": "Paris",
     "maker": "Sarah",
@@ -38,7 +38,7 @@
   {
     "id": "gallery-5",
     "designId": "beside-table",
-    "image": "/images/community/gallery-1.png",
+    "image": "/images/community/gallery-8.jpg",
     "workshop": "Makers Lyon",
     "city": "Lyon",
     "maker": "Thomas",
@@ -47,7 +47,7 @@
   {
     "id": "gallery-6",
     "designId": "beside-table",
-    "image": "/images/community/gallery-2.png",
+    "image": "/images/community/gallery-5.webp",
     "workshop": "Atelier du Filtre",
     "city": "Nantes",
     "maker": "Élise",
@@ -56,7 +56,7 @@
   {
     "id": "gallery-7",
     "designId": "desk-lamp",
-    "image": "/images/community/gallery-2.png",
+    "image": "/images/community/gallery-3.webp",
     "workshop": "MakeICI",
     "city": "Nantes",
     "maker": "Amanda",
@@ -65,7 +65,7 @@
   {
     "id": "gallery-8",
     "designId": "desk-lamp",
-    "image": "/images/community/gallery-1.png",
+    "image": "/images/community/gallery-6.webp",
     "workshop": "La Fabrique du Marais",
     "city": "Paris",
     "maker": "Marc",
@@ -74,7 +74,7 @@
   {
     "id": "gallery-9",
     "designId": "desk-lamp",
-    "image": "/images/community/gallery-2.png",
+    "image": "/images/objects/desk-lamp-1.webp",
     "workshop": "Makers Lyon",
     "city": "Lyon",
     "maker": "Claire",
@@ -83,7 +83,7 @@
   {
     "id": "gallery-10",
     "designId": "wall-shelf",
-    "image": "/images/community/gallery-1.png",
+    "image": "/images/objects/wall-shelf.jpg",
     "workshop": "Atelier du Filtre",
     "city": "Nantes",
     "maker": "Lucas",
@@ -92,7 +92,7 @@
   {
     "id": "gallery-11",
     "designId": "wall-shelf",
-    "image": "/images/community/gallery-2.png",
+    "image": "/images/community/gallery-1.webp",
     "workshop": "MakeICI",
     "city": "Nantes",
     "maker": "Amanda",
@@ -101,7 +101,7 @@
   {
     "id": "gallery-12",
     "designId": "ceramic-vase",
-    "image": "/images/community/gallery-1.png",
+    "image": "/images/objects/ceramic-vase.webp",
     "workshop": "MakeICI",
     "city": "Nantes",
     "maker": "Amanda",
@@ -110,7 +110,7 @@
   {
     "id": "gallery-13",
     "designId": "ceramic-vase",
-    "image": "/images/community/gallery-2.png",
+    "image": "/images/community/gallery-2.webp",
     "workshop": "Atelier du Filtre",
     "city": "Nantes",
     "maker": "Élise",

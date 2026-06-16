@@ -8,13 +8,12 @@ interface DesignStudioBannerProps {
 }
 
 export function DesignStudioBanner({ studio }: DesignStudioBannerProps) {
-  const imageIndex = studio.imageIndex ?? 2;
-
   return (
     <section className="relative w-full aspect-[2/1] overflow-hidden rounded-[2px]">
       <PlaceholderImage
         className="absolute inset-0 h-full w-full"
-        index={imageIndex}
+        src={studio.image}
+        index={studio.imageIndex ?? 2}
         alt={studio.designBy}
       />
       <div className="absolute inset-0 flex items-center justify-center p-6">

@@ -22,14 +22,15 @@ function useIsDesktop() {
 }
 
 interface ProductScrollSectionProps {
-  imageCount: number;
+  images: string[];
   children: React.ReactNode;
 }
 
 export function ProductScrollSection({
-  imageCount,
+  images,
   children,
 }: ProductScrollSectionProps) {
+  const imageCount = images.length;
   const isDesktop = useIsDesktop();
   const sectionRef = useRef<HTMLDivElement>(null);
   const contentRef = useRef<HTMLDivElement>(null);
@@ -105,13 +106,18 @@ export function ProductScrollSection({
     return (
       <div className="flex flex-col gap-6 w-full">
         <div className="flex flex-col gap-2 w-full">
-          {Array.from({ length: imageCount }).map((_, i) => (
-            <PlaceholderImage
-              key={i}
-              className="w-full aspect-[4/5] max-h-[480px]"
-              index={i}
-              alt={`Product image ${i + 1}`}
-            />
+          {images.map((src, i) => (
+            <div
+              key={`${src}-${i}`}
+              className="relative w-full aspect-[4/5] max-h-[420px] overflow-hidden rounded-[2px]"
+            >
+              <PlaceholderImage
+                src={src}
+                className="absolute inset-0 h-full w-full"
+                index={i}
+                alt={`Product image ${i + 1}`}
+              />
+            </div>
           ))}
         </div>
         <div className="flex flex-col gap-12 w-full">{children}</div>
@@ -126,27 +132,32 @@ export function ProductScrollSection({
       style={{ height: layout.sectionHeight || undefined }}
     >
       <div
-        className="sticky flex gap-20 w-full items-start"
+        className="sticky flex gap-12 lg:gap-20 w-full items-start"
         style={{
           top: layout.headerHeight,
           height: layout.stickyHeight || undefined,
         }}
       >
         <div
-          className="w-[694px] shrink-0 overflow-hidden"
+          className="w-full max-w-[694px] lg:w-[694px] shrink-0 overflow-hidden"
           style={{ height: layout.visibleHeight || undefined }}
         >
           <div
             className="flex flex-col gap-2 will-change-transform"
             style={{ transform: `translateY(-${translateY}px)` }}
           >
-            {Array.from({ length: imageCount }).map((_, i) => (
-              <PlaceholderImage
-                key={i}
-                className="h-[742px] w-full"
-                index={i}
-                alt={`Product image ${i + 1}`}
-              />
+            {images.map((src, i) => (
+              <div
+                key={`${src}-${i}`}
+                className="h-[742px] w-full shrink-0 overflow-hidden rounded-[2px]"
+              >
+                <PlaceholderImage
+                  src={src}
+                  className="h-full w-full"
+                  index={i}
+                  alt={`Product image ${i + 1}`}
+                />
+              </div>
             ))}
           </div>
         </div>

@@ -47,11 +47,19 @@ export const fr = {
     step3Title: "Réserver sa première session",
     step3Text:
       "Réservez votre séance d'initiation. Les fichiers et instructions sont enregistrés dans votre compte.",
-    ctaTitle: "Vous souhaitez contribuer ?",
-    ctaSubtitle:
-      "Rejoignez les designers et architectes qui croient en un artisanat honnête.",
     contribute: "Contribuer",
-    browse: "Parcourir",
+    proCtaTag: "Professionnels",
+    proCtaTitle: "Équipez vos espaces de fabrication",
+    proCtaText:
+      "Studios, écoles, collectivités : déployez un catalogue open source et un parcours d'initiation clé en main pour vos publics.",
+    proCtaButton: "Nous contacter",
+    contributeCtaTag: "Designers & makers",
+    contributeCtaTitle: "Partagez un design open source",
+    contributeCtaText:
+      "Publiez vos fichiers, documentez vos matériaux et machines — nous les rendons accessibles dans les ateliers partenaires.",
+    testimonyQuote:
+      "« En une séance j'ai compris les machines et osé assembler ma table. Les fichiers dans mon compte, c'est ce qui m'a donné confiance pour continuer seule. »",
+    testimonyAuthor: "Amanda · réalisée à MakeICI, Nantes",
   },
   catalogue: {
     title: "Catalogue",

@@ -14,7 +14,7 @@
       "Vendredi : 9h30 – 18h",
       "Samedi : 10h – 17h"
     ],
-    "image": "/images/placeholders/workshop-1.jpg",
+    "image": "/images/workshops/atelier-nantes.jpg",
     "description": "Atelier partagé de 400 m² au centre de Nantes. Bois, métal et céramique. Accompagnement par des artisans pour vos premiers pas en fabrication.",
     "sessionPrice": 45,
     "equipment": [
@@ -51,7 +51,7 @@
       "Vendredi : 10h – 19h",
       "Samedi : 11h – 18h"
     ],
-    "image": "/images/placeholders/workshop-2.jpg",
+    "image": "/images/workshops/fabrique-paris.jpg",
     "description": "Espace de fabrication ouvert aux créateurs et designers. Machines professionnelles et zone d'assemblage lumineuse.",
     "sessionPrice": 55,
     "sessionPriceNote": "Tarif Paris — atelier équipé machines pro",
@@ -89,7 +89,7 @@
       "Vendredi : 9h – 18h",
       "Samedi : 10h – 16h"
     ],
-    "image": "/images/placeholders/workshop-3.jpg",
+    "image": "/images/workshops/makers-lyon.jpg",
     "description": "Fab lab et atelier bois au bord du Rhône. Idéal pour les projets de mobilier et d'éclairage sur mesure.",
     "sessionPrice": 45,
     "equipment": [

@@ -62,6 +62,9 @@ export function WorkshopPicker({
                 isSelected && "bg-[var(--opacity-neutral-5)]"
               )}
             >
+              <div
+                className={cn(isSelected && "px-4 sm:px-6")}
+              >
               <div className="flex flex-col sm:flex-row justify-between gap-4 sm:gap-6 items-start">
                 <button
                   type="button"
@@ -131,6 +134,7 @@ export function WorkshopPicker({
                 >
                   {fr.product.learnMore}
                 </Button>
+              </div>
               </div>
             </div>
           );

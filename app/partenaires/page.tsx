@@ -20,6 +20,7 @@ export default function PartnersPage() {
             >
               <PlaceholderImage
                 className="h-[240px] w-full"
+                src={workshop.image}
                 index={i + 1}
                 alt={workshop.name}
               />

@@ -13,18 +13,12 @@ export function Footer() {
             <p className="text-h3 text-celeste-light">{fr.brand}</p>
           </div>
           <div className="border-t border-celeste-light pt-1.5">
-            <div className="flex flex-col sm:flex-row gap-6 sm:gap-1 sm:justify-between">
-              <div className="flex flex-col gap-8">
-                <div className="flex flex-col gap-1">
-                  <p className="text-medium">{fr.footer.email}</p>
-                  <p className="text-medium">{fr.footer.phone}</p>
-                </div>
-                <p className="text-medium">{fr.footer.social}</p>
+            <div className="flex flex-col gap-8">
+              <div className="flex flex-col gap-1">
+                <p className="text-medium">{fr.footer.email}</p>
+                <p className="text-medium">{fr.footer.phone}</p>
               </div>
-              <div
-                className="hidden sm:block size-[200px] lg:size-[388px] shrink-0 rounded-[2px] bg-celeste-light/30"
-                aria-hidden
-              />
+              <p className="text-medium">{fr.footer.social}</p>
             </div>
           </div>
         </div>

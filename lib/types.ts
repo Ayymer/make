@@ -21,6 +21,7 @@ export interface DesignStudio {
   description: string;
   href?: string;
   imageIndex?: number;
+  image?: string;
 }
 
 export interface Workshop {

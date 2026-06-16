@@ -15,11 +15,23 @@ export function PlaceholderImage({
   className,
   index = 0,
   alt = "",
+  src,
 }: {
   className?: string;
   index?: number;
   alt?: string;
+  src?: string;
 }) {
+  if (src) {
+    return (
+      <img
+        src={src}
+        alt={alt || ""}
+        className={cn("block rounded-[2px] object-cover object-center", className)}
+      />
+    );
+  }
+
   return (
     <div
       className={cn(

@@ -5,10 +5,10 @@ import { PlaceholderImage } from "@/components/ui/PlaceholderImage";
 import { HeroLoop } from "@/components/home/HeroLoop";
 import { HowItWorks } from "@/components/home/HowItWorks";
 import { CommunityGallery } from "@/components/home/CommunityGallery";
+import { HomeClosingCta } from "@/components/home/HomeClosingCta";
 import { designs } from "@/lib/data";
 import { fr } from "@/lib/content/fr";
 import { PAGE_PADDING } from "@/lib/nav";
-import { comingSoonHref } from "@/lib/routes";
 
 export default function HomePage() {
   const featured = designs.slice(0, 3);
@@ -57,11 +57,12 @@ export default function HomePage() {
                 href={`/designs/${d.id}`}
                 className="flex flex-col gap-2.5 min-w-0 no-underline text-neutral-darkest hover:opacity-80"
               >
-                <PlaceholderImage
-                  className="w-full h-[280px] sm:h-[320px] lg:h-[388px]"
-                  index={i}
-                  alt={d.name}
-                />
+            <PlaceholderImage
+              className="w-full h-[280px] sm:h-[320px] lg:h-[388px]"
+              src={d.images[0]}
+              index={i}
+              alt={d.name}
+            />
                 <p className="text-medium">{d.name}</p>
               </Link>
             ))}
@@ -76,24 +77,7 @@ export default function HomePage() {
 
       <CommunityGallery preview />
 
-      {/* CTA */}
-      <section className={`${PAGE_PADDING} py-16 lg:py-[112px] w-full flex flex-col gap-12 lg:gap-20`}>
-        <div className="max-w-[768px] w-full flex flex-col gap-8 items-center mx-auto text-center">
-          <div className="flex flex-col gap-6">
-            <h2 className="text-h2">{fr.home.ctaTitle}</h2>
-            <p className="text-medium">{fr.home.ctaSubtitle}</p>
-          </div>
-          <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
-            <Button variant="primary" href={comingSoonHref("Contribuer")} className="w-full sm:w-auto text-center">
-              {fr.home.contribute}
-            </Button>
-            <Button variant="outline" href="/catalogue" className="w-full sm:w-auto text-center">
-              {fr.home.browse}
-            </Button>
-          </div>
-        </div>
-        <PlaceholderImage className="w-full aspect-[1280/738]" index={4} alt="CTA" />
-      </section>
+      <HomeClosingCta />
     </PageShell>
   );
 }
