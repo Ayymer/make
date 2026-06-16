@@ -9,7 +9,11 @@ export const fr = {
     cart: "Panier",
     allProducts: "Tous les produits",
     newArrivals: "Nouveaux arrivés",
+    allShort: "Tous",
+    newShort: "Nouveaux",
     featured: "Sélection",
+    viewDesign: "Voir le design",
+    seeAll: "Voir tout",
   },
   infoMenu: [
     { label: "À propos", href: "/a-propos" },
@@ -28,8 +32,6 @@ export const fr = {
     newItemsTitle: "Nouveautés",
     newItemsSubtitle:
       "Commencez par regarder. Voyez ce que d'autres ont fabriqué et ce qui vous inspire.",
-    communityTitle:
-      "Exemples de meubles fabriqués par les membres de la communauté.",
     communityCta: "Voir toute la galerie",
     explore: "Explorer",
     learn: "Apprendre",
@@ -73,18 +75,35 @@ export const fr = {
       "Des réalisations partagées par les membres Make, dans les ateliers partenaires partout en France.",
     madeAt: "Réalisé à",
     by: "par",
+    communitySectionTitle:
+      "Exemples de meubles fabriqués par les\nmembres de la communauté.",
   },
   product: {
     description: "DESCRIPTION",
+    specifications: "SPÉCIFICATIONS",
     materials: "MATÉRIAUX",
     machines: "MACHINES",
+    difficultyLabel: "Difficulté",
+    dimensionsLabel: "Dimensions",
+    estimatedTimeLabel: "Temps estimé",
+    filesIncludedLabel: "Fichiers inclus",
+    machinesOptionalLabel: "Machines optionnelles",
     selectWorkshop: "Sélectionner un lieu de fabrication",
     cityPlaceholder: "Entrer une ville",
-    learnMore: "en savoir plus →",
+    learnMore: "en savoir plus",
     bookSession: "Réserver une séance d'initiation",
-    bookNote:
+    tarif: "Tarif",
+    sessionPriceLabel: "Séance d'initiation",
+    tarifNote:
       "La séance d'initiation permet de découvrir l'atelier, les machines et le processus de fabrication avant de commencer votre projet.",
+    slotsAvailable: "Créneaux disponibles",
+    contactWorkshop: "Contactez l'atelier",
     relatedTitle: "Vous pourriez aussi aimer",
+    designedByLine1: "Conçu et partagé",
+    designedByLine2: "ouvertement par :",
+    learnMoreStudio: "En savoir plus",
+    communityGalleryCta: "Voir toute la galerie",
+    closeGallery: "Fermer",
   },
   workshop: {
     label: "LIEUX",
@@ -100,6 +119,9 @@ export const fr = {
     summary: "Résumé de votre réservation",
     design: "Design",
     workshop: "Atelier",
+    tarif: "Tarif",
+    tarifNote:
+      "La séance d'initiation permet de découvrir l'atelier, les machines et le processus de fabrication avant de commencer votre projet.",
     selectSlot: "Choisissez un créneau",
     confirm: "Confirmer la réservation",
     back: "Retour",

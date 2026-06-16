@@ -23,6 +23,9 @@ const steps = [
   },
 ];
 
+const tableHeaderLabel =
+  "font-light-label text-tiny text-bistre lowercase";
+
 export function HowItWorks() {
   return (
     <section className={`${PAGE_PADDING} py-12 flex flex-col gap-16 bg-celeste-lighter w-full`}>
@@ -36,15 +39,15 @@ export function HowItWorks() {
           <div key={step.num} className="flex flex-col w-full">
             <div className="flex w-full gap-3 border-b border-black">
               <div className="w-[80px] shrink-0 py-1.5">
-                <p className="font-mono-label">{step.num}</p>
+                <p className={tableHeaderLabel}>{step.num}</p>
               </div>
 
               <div className="flex flex-1 min-w-0">
                 <div className="flex-1 min-w-0 py-1.5">
-                  <p className="font-mono-label lowercase">étapes</p>
+                  <p className={tableHeaderLabel}>étapes</p>
                 </div>
                 <div className="flex-1 min-w-0 py-1.5">
-                  <p className="font-mono-label lowercase">details</p>
+                  <p className={tableHeaderLabel}>details</p>
                 </div>
               </div>
 

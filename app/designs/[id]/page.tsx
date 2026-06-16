@@ -1,17 +1,21 @@
 import { notFound } from "next/navigation";
 import { PageShell } from "@/components/layout/PageShell";
-import { ImageGallery } from "@/components/product/ImageGallery";
-import { ProductTabs } from "@/components/product/ProductTabs";
+import { DesignStudioBanner } from "@/components/product/DesignStudioBanner";
+import { ProductCommunityGallery } from "@/components/product/ProductCommunityGallery";
+import { ProductScrollSection } from "@/components/product/ProductScrollSection";
+import { ProductTabs, ProductDifficultyBadge } from "@/components/product/ProductTabs";
 import { WorkshopPicker } from "@/components/product/WorkshopPicker";
 import { ProductCard } from "@/components/catalogue/ProductCard";
 import { Button } from "@/components/ui/Button";
-import { PlaceholderImage } from "@/components/ui/PlaceholderImage";
+import { Breadcrumb } from "@/components/ui/Breadcrumb";
 import {
   getDesignById,
   designs,
   workshops,
+  getCommunityItemsForDesign,
 } from "@/lib/data";
 import { fr } from "@/lib/content/fr";
+import { getProductBreadcrumbs } from "@/lib/product-breadcrumbs";
 import { PAGE_PADDING } from "@/lib/nav";
 
 export default async function DesignPage({
@@ -25,26 +29,36 @@ export default async function DesignPage({
   if (!design) notFound();
 
   const related = designs.filter((d) => d.id !== id).slice(0, 3);
+  const communityItems = getCommunityItemsForDesign(design.id);
 
   return (
     <PageShell>
       <div className={`${PAGE_PADDING} py-20 w-full flex flex-col gap-12`}>
-        <div className="flex justify-between gap-6 items-start w-full">
-          <ImageGallery count={design.images.length} />
-          <div className="flex-1 min-w-0 flex flex-col gap-20">
-            <div className="flex flex-col gap-12 py-8">
+        <ProductScrollSection imageCount={design.images.length}>
+          <div className="flex flex-col gap-12 py-8 pb-12">
+            <Breadcrumb items={getProductBreadcrumbs(design)} />
+            <div className="flex flex-col gap-2">
               <h1 className="text-h5">{design.name}</h1>
-              <ProductTabs
-                description={design.description}
-                materials={design.materials}
-                machines={design.machines}
-              />
+              <ProductDifficultyBadge difficulty={design.difficulty} />
             </div>
+            <ProductTabs
+              description={design.description}
+              materials={design.materials}
+              machines={design.machines}
+              machinesOptional={design.machinesOptional}
+              dimensions={design.dimensions}
+              estimatedTime={design.estimatedTime}
+              filesIncluded={design.filesIncluded}
+            />
+          </div>
+          <div className="border-t border-neutral-light pt-6 w-full">
             <WorkshopPicker workshops={workshops} designId={design.id} />
           </div>
-        </div>
+        </ProductScrollSection>
 
-        <PlaceholderImage className="w-full aspect-[2/1]" index={2} alt="Detail" />
+        <DesignStudioBanner studio={design.studio} />
+
+        <ProductCommunityGallery items={communityItems} />
 
         <section className="flex flex-col gap-12">
           <h2 className="text-h2">{fr.product.relatedTitle}</h2>

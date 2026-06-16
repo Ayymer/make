@@ -14,12 +14,20 @@ export function ProductCard({ design, index = 0, className }: ProductCardProps) 
     <Link
       href={`/designs/${design.id}`}
       className={cn(
-        "flex flex-col gap-1 w-[261px] no-underline text-neutral-darkest hover:opacity-80",
+        "group flex flex-col gap-1 w-[261px] no-underline text-neutral-darkest",
         className
       )}
     >
-      <PlaceholderImage className="h-[240px] w-full" index={index} alt={design.name} />
-      <p className="text-medium">{design.name}</p>
+      <div className="overflow-hidden rounded-[2px]">
+        <PlaceholderImage
+          className="h-[240px] w-full transition-transform duration-500 ease-out group-hover:scale-[1.03]"
+          index={index}
+          alt={design.name}
+        />
+      </div>
+      <p className="text-medium transition-colors duration-200 group-hover:text-bistre">
+        {design.name}
+      </p>
       <p className="text-tiny text-neutral-light">{design.category}</p>
     </Link>
   );

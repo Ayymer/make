@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Link from "next/link";
 import { PageShell } from "@/components/layout/PageShell";
 import { PlaceholderImage } from "@/components/ui/PlaceholderImage";
 import { Button } from "@/components/ui/Button";
@@ -76,9 +75,9 @@ export default function AccountPage() {
           </div>
         )}
 
-        <Link href="/catalogue" className="text-medium underline">
+        <Button variant="link" href="/catalogue" className="text-medium">
           {fr.home.explore}
-        </Link>
+        </Button>
       </div>
     </PageShell>
   );

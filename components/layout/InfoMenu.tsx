@@ -1,11 +1,17 @@
 import Link from "next/link";
 import { fr } from "@/lib/content/fr";
-import { PAGE_PADDING } from "@/lib/nav";
 
-export function InfoMenu() {
+interface InfoMenuProps {
+  alignLeft: number;
+}
+
+export function InfoMenu({ alignLeft }: InfoMenuProps) {
   return (
-    <div className={`${PAGE_PADDING} pb-12 pt-8 w-full`}>
-      <nav className="flex flex-col gap-1 max-w-[400px]">
+    <div className="w-full pb-12 pt-8">
+      <nav
+        className="flex flex-col gap-1 text-left"
+        style={{ paddingLeft: alignLeft }}
+      >
         {fr.infoMenu.map((item) => (
           <Link
             key={item.href}

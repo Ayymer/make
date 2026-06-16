@@ -23,43 +23,42 @@ export default function HomePage() {
           <h1 className="text-h2 text-white whitespace-pre-line max-w-[768px]">
             {fr.home.heroTitle}
           </h1>
-          <Button variant="ghost" href="/catalogue" className="text-bistre-lightest">
-            <span>→</span>
+          <Button variant="link" href="/catalogue" className="text-bistre-lightest">
             {fr.home.heroCta}
           </Button>
         </div>
       </section>
 
       {/* Manifesto */}
-      <section className={`${PAGE_PADDING} border-b border-neutral-light py-[112px] flex justify-center`}>
+      <section className={`${PAGE_PADDING} py-[112px] flex justify-center`}>
         <div className="max-w-[768px] w-full flex flex-col gap-6 items-start text-left">
           <p className="text-h5">{fr.home.manifesto}</p>
-          <Link
+          <Button
+            variant="link"
             href="/a-propos"
-            className="font-light-label text-medium flex items-center gap-3 hover:opacity-80 no-underline"
+            className="font-light-label text-medium"
           >
-            <span>→</span>
-            <span className="underline">{fr.home.moreAbout}</span>
-          </Link>
+            {fr.home.moreAbout}
+          </Button>
         </div>
       </section>
 
       {/* Nouveautés */}
-      <section className={`${PAGE_PADDING} py-20 w-full flex flex-col gap-12`}>
-        <div className="w-full flex flex-col gap-12">
+      <section className={`${PAGE_PADDING} pb-20 w-full`}>
+        <div className="border-t border-neutral-light pt-6 w-full flex flex-col gap-12">
           <div className="flex flex-col gap-6">
             <h2 className="text-h2">{fr.home.newItemsTitle}</h2>
             <p className="text-medium">{fr.home.newItemsSubtitle}</p>
           </div>
-          <div className="flex gap-6 w-full">
+          <div className="grid w-full grid-cols-[1.4fr_1fr_1fr] gap-6 items-start">
             {featured.map((d, i) => (
               <Link
                 key={d.id}
                 href={`/designs/${d.id}`}
-                className="flex flex-col gap-2.5 no-underline text-neutral-darkest hover:opacity-80 flex-1 first:flex-[1.2]"
+                className="flex flex-col gap-2.5 min-w-0 no-underline text-neutral-darkest hover:opacity-80"
               >
                 <PlaceholderImage
-                  className={i === 0 ? "h-[388px] w-full" : "size-[388px]"}
+                  className="w-full h-[388px]"
                   index={i}
                   alt={d.name}
                 />
@@ -67,10 +66,10 @@ export default function HomePage() {
               </Link>
             ))}
           </div>
+          <Button variant="link" href="/catalogue" className="self-start text-medium">
+            {fr.home.heroCta}
+          </Button>
         </div>
-        <Button variant="outline-dark" href="/catalogue" className="self-start">
-          {fr.home.heroCta}
-        </Button>
       </section>
 
       <HowItWorks />

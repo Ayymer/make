@@ -16,9 +16,29 @@ interface HeaderProps {
 export function Header({ overlay = false }: HeaderProps) {
   const [shopOpen, setShopOpen] = useState(false);
   const [infoOpen, setInfoOpen] = useState(false);
+  const [infoMenuLeft, setInfoMenuLeft] = useState(0);
   const headerRef = useRef<HTMLElement>(null);
+  const panelRef = useRef<HTMLDivElement>(null);
+  const infoBtnRef = useRef<HTMLButtonElement>(null);
 
   const menuOpen = shopOpen || infoOpen;
+
+  useEffect(() => {
+    if (!infoOpen) return;
+
+    function updateInfoMenuAlign() {
+      if (!infoBtnRef.current || !panelRef.current) return;
+      setInfoMenuLeft(
+        infoBtnRef.current.getBoundingClientRect().left -
+          panelRef.current.getBoundingClientRect().left
+      );
+    }
+
+    updateInfoMenuAlign();
+    requestAnimationFrame(updateInfoMenuAlign);
+    window.addEventListener("resize", updateInfoMenuAlign);
+    return () => window.removeEventListener("resize", updateInfoMenuAlign);
+  }, [infoOpen]);
 
   useEffect(() => {
     if (!menuOpen) return;
@@ -35,7 +55,7 @@ export function Header({ overlay = false }: HeaderProps) {
   }, [menuOpen]);
 
   const linkClass =
-    "nav-item no-underline transition-opacity hover:opacity-70 transition-colors duration-200";
+    "nav-item no-underline hover:opacity-70 transition-opacity duration-150";
 
   const linkLarge = cn(linkClass, "text-large");
   const linkMedium = cn(linkClass, "text-medium");
@@ -43,14 +63,12 @@ export function Header({ overlay = false }: HeaderProps) {
   return (
     <header
       ref={headerRef}
-      className={cn(
-        "w-full z-50 transition-colors duration-200",
-        overlay ? "fixed top-0 left-0 right-0" : "relative"
-      )}
+      className={cn("w-full z-50", overlay ? "fixed top-0 left-0 right-0" : "relative")}
     >
       <div
+        ref={panelRef}
         className={cn(
-          "transition-colors duration-200",
+          "transition-[background-color] duration-150",
           menuOpen
             ? "bg-bistre text-celeste-lighter"
             : "bg-transparent text-neutral-darkest"
@@ -94,6 +112,7 @@ export function Header({ overlay = false }: HeaderProps) {
 
           <div className="flex items-center gap-8">
             <button
+              ref={infoBtnRef}
               type="button"
               onClick={() => {
                 setShopOpen(false);
@@ -111,8 +130,8 @@ export function Header({ overlay = false }: HeaderProps) {
           </div>
         </div>
 
-        {shopOpen && <MegaMenu />}
-        {infoOpen && <InfoMenu />}
+        {shopOpen && <div className="animate-menu-in"><MegaMenu /></div>}
+        {infoOpen && <div className="animate-menu-in"><InfoMenu alignLeft={infoMenuLeft} /></div>}
       </div>
     </header>
   );

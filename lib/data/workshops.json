@@ -16,6 +16,7 @@
     ],
     "image": "/images/placeholders/workshop-1.jpg",
     "description": "Atelier partagé de 400 m² au centre de Nantes. Bois, métal et céramique. Accompagnement par des artisans pour vos premiers pas en fabrication.",
+    "sessionPrice": 45,
     "equipment": [
       {
         "name": "Scie à ruban",
@@ -52,6 +53,8 @@
     ],
     "image": "/images/placeholders/workshop-2.jpg",
     "description": "Espace de fabrication ouvert aux créateurs et designers. Machines professionnelles et zone d'assemblage lumineuse.",
+    "sessionPrice": 55,
+    "sessionPriceNote": "Tarif Paris — atelier équipé machines pro",
     "equipment": [
       {
         "name": "Scie à format",
@@ -88,6 +91,7 @@
     ],
     "image": "/images/placeholders/workshop-3.jpg",
     "description": "Fab lab et atelier bois au bord du Rhône. Idéal pour les projets de mobilier et d'éclairage sur mesure.",
+    "sessionPrice": 45,
     "equipment": [
       {
         "name": "Scie circulaire sur table",

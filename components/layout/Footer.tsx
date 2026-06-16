@@ -9,12 +9,10 @@ export function Footer() {
     <footer className="bg-bistre text-celeste-lighter w-full">
       <div className={`${PAGE_PADDING} pt-12 flex flex-col gap-12`}>
         <div className="grid grid-cols-2 gap-3">
-          <div>
-            <hr className="border-0 border-t border-celeste-light mb-6" />
+          <div className="border-t border-celeste-light pt-1.5">
             <p className="text-h3 text-celeste-light">{fr.brand}</p>
           </div>
-          <div>
-            <hr className="border-0 border-t border-celeste-light mb-6" />
+          <div className="border-t border-celeste-light pt-1.5">
             <div className="flex gap-1 justify-between">
               <div className="flex flex-col gap-8">
                 <div className="flex flex-col gap-1">
@@ -32,8 +30,7 @@ export function Footer() {
         </div>
 
         <div className="grid grid-cols-2 gap-3">
-          <div>
-            <hr className="border-0 border-t border-celeste-light mb-8" />
+          <div className="border-t border-celeste-light pt-1.5">
             <div className="flex flex-col gap-8 max-w-[504px]">
               <p className="text-medium">{fr.footer.newsletter}</p>
               <div className="flex flex-col gap-3 max-w-[500px]">
@@ -61,9 +58,11 @@ export function Footer() {
               { title: fr.footer.info, links: fr.footer.infoLinks },
               { title: fr.footer.account, links: fr.footer.accountLinks },
             ].map((col) => (
-              <div key={col.title} className="flex flex-col">
-                <hr className="border-0 border-t border-celeste-light mb-8" />
-                <p className="text-medium mb-4">{col.title}</p>
+              <div
+                key={col.title}
+                className="flex flex-col border-t border-celeste-light pt-1.5 gap-1"
+              >
+                <p className="text-medium">{col.title}</p>
                 <div className="flex flex-col gap-1">
                   {col.links.map((link) => (
                     <Link
@@ -80,8 +79,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="flex flex-col gap-2 pt-6">
-          <hr className="border-0 border-t border-celeste-light" />
+        <div className="border-t border-celeste-light py-1.5">
           <div className="grid grid-cols-2">
             <p className="text-base">{fr.footer.copyright}</p>
             <Link

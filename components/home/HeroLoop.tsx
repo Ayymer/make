@@ -67,17 +67,9 @@ export function HeroLoop() {
             key={i}
             type="button"
             onClick={() => goToSlide(i)}
-            className="flex flex-col gap-2 min-w-[48px] bg-transparent border-0 cursor-pointer p-0 text-left"
+            className="block min-w-[48px] w-12 bg-transparent border-0 cursor-pointer p-0"
             aria-label={`Image ${i + 1}`}
           >
-            <span
-              className={cn(
-                "font-mono-label text-sm transition-colors",
-                i === index ? "text-white" : "text-white/50"
-              )}
-            >
-              {i + 1}
-            </span>
             <span className="block h-px w-full bg-white/25 overflow-hidden">
               <span
                 className="block h-full bg-white transition-none"

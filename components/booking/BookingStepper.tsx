@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { fr } from "@/lib/content/fr";
-import { getDesignById, getWorkshopById, getSlotsForWorkshop } from "@/lib/data";
+import { formatSessionPrice, getDesignById, getWorkshopById, getSlotsForWorkshop } from "@/lib/data";
 import { createBooking } from "@/lib/store/booking";
 import { Button } from "@/components/ui/Button";
 import { Divider } from "@/components/ui/Divider";
@@ -26,6 +26,7 @@ export function BookingStepper({ designId, workshopId }: BookingStepperProps) {
   }
 
   const selectedSlot = slots.find((s) => s.id === selectedSlotId);
+  const priceLabel = formatSessionPrice(workshop.sessionPrice);
 
   const steps = [fr.booking.step1, fr.booking.step2, fr.booking.step3];
 
@@ -72,17 +73,27 @@ export function BookingStepper({ designId, workshopId }: BookingStepperProps) {
       {step === 0 && (
         <div className="flex flex-col gap-6">
           <p className="text-h5">{fr.booking.summary}</p>
-          <div className="grid grid-cols-2 gap-8 text-medium">
+          <div className="grid grid-cols-3 gap-8 text-medium">
             <div>
-              <p className="text-tiny text-neutral-light mb-1">{fr.booking.design}</p>
+              <p className="text-tiny text-bistre-light mb-1">{fr.booking.design}</p>
               <p>{design.name}</p>
             </div>
             <div>
-              <p className="text-tiny text-neutral-light mb-1">{fr.booking.workshop}</p>
+              <p className="text-tiny text-bistre-light mb-1">{fr.booking.workshop}</p>
               <p>{workshop.name}</p>
-              <p className="text-tiny text-neutral-light mt-1">{workshop.address}</p>
+              <p className="text-tiny text-bistre-light mt-1">{workshop.address}</p>
+            </div>
+            <div>
+              <p className="text-tiny text-bistre-light mb-1">{fr.booking.tarif}</p>
+              <p>{priceLabel}</p>
+              {workshop.sessionPriceNote && (
+                <p className="text-tiny text-bistre-light mt-1">
+                  {workshop.sessionPriceNote}
+                </p>
+              )}
             </div>
           </div>
+          <p className="text-tiny text-bistre-light">{fr.booking.tarifNote}</p>
           <Button variant="primary" onClick={() => setStep(1)}>
             {fr.booking.next}
           </Button>
@@ -135,6 +146,9 @@ export function BookingStepper({ designId, workshopId }: BookingStepperProps) {
             <p>
               {new Date(selectedSlot.date).toLocaleDateString("fr-FR")} à{" "}
               {selectedSlot.time}
+            </p>
+            <p className="text-tiny text-bistre-light">
+              {fr.booking.tarif} · {priceLabel}
             </p>
           </div>
           <div className="flex gap-4">

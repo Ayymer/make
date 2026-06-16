@@ -24,8 +24,7 @@ export default function CareersPage() {
           ))}
         </div>
 
-        <Button variant="outline-dark" href="/contact" className="self-start">
-          <span>→</span>
+        <Button variant="link" href="/contact" className="self-start">
           {fr.careers.cta}
         </Button>
       </div>

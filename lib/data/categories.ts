@@ -57,4 +57,11 @@ export const megaMenuCategories: CategoryGroup[] = [
       { label: "Panneaux", href: "/catalogue?cat=Rangement&sub=Panneaux" },
     ],
   },
+  {
+    label: "Accessoires",
+    href: "/catalogue?cat=Accessoires",
+    subcategories: [
+      { label: "Organisation", href: "/catalogue?cat=Accessoires&sub=Organisation" },
+    ],
+  },
 ];

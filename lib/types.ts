@@ -9,6 +9,18 @@ export interface Design {
   materials: string;
   machines: string;
   difficulty: string;
+  dimensions: string;
+  estimatedTime: string;
+  filesIncluded: string;
+  machinesOptional?: string;
+  studio: DesignStudio;
+}
+
+export interface DesignStudio {
+  designBy: string;
+  description: string;
+  href?: string;
+  imageIndex?: number;
 }
 
 export interface Workshop {
@@ -22,6 +34,8 @@ export interface Workshop {
   image: string;
   description: string;
   equipment: EquipmentItem[];
+  sessionPrice: number;
+  sessionPriceNote?: string;
 }
 
 export interface EquipmentItem {

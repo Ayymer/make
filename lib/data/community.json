@@ -1,22 +1,25 @@
 [
   {
     "id": "gallery-1",
+    "designId": "beside-table",
     "image": "/images/community/gallery-1.png",
     "workshop": "MakeICI",
     "city": "Nantes",
     "maker": "Amanda",
-    "title": "Bol en céramique"
+    "title": "Table d'appoint en hêtre"
   },
   {
     "id": "gallery-2",
+    "designId": "beside-table",
     "image": "/images/community/gallery-2.png",
     "workshop": "MakeICI",
     "city": "Nantes",
     "maker": "Amanda",
-    "title": "Verre texturé"
+    "title": "Variante chêne clair"
   },
   {
     "id": "gallery-3",
+    "designId": "beside-table",
     "image": "/images/community/gallery-1.png",
     "workshop": "Atelier du Filtre",
     "city": "Nantes",
@@ -25,22 +28,88 @@
   },
   {
     "id": "gallery-4",
+    "designId": "beside-table",
     "image": "/images/community/gallery-2.png",
     "workshop": "La Fabrique du Marais",
     "city": "Paris",
     "maker": "Sarah",
-    "title": "Suspension linéaire"
+    "title": "Table basse modulaire"
   },
   {
     "id": "gallery-5",
+    "designId": "beside-table",
     "image": "/images/community/gallery-1.png",
     "workshop": "Makers Lyon",
     "city": "Lyon",
     "maker": "Thomas",
-    "title": "Tabouret empilable"
+    "title": "Finition huile de lin"
   },
   {
     "id": "gallery-6",
+    "designId": "beside-table",
+    "image": "/images/community/gallery-2.png",
+    "workshop": "Atelier du Filtre",
+    "city": "Nantes",
+    "maker": "Élise",
+    "title": "Connecteurs laiton"
+  },
+  {
+    "id": "gallery-7",
+    "designId": "desk-lamp",
+    "image": "/images/community/gallery-2.png",
+    "workshop": "MakeICI",
+    "city": "Nantes",
+    "maker": "Amanda",
+    "title": "Lampe de bureau"
+  },
+  {
+    "id": "gallery-8",
+    "designId": "desk-lamp",
+    "image": "/images/community/gallery-1.png",
+    "workshop": "La Fabrique du Marais",
+    "city": "Paris",
+    "maker": "Marc",
+    "title": "Base béton poli"
+  },
+  {
+    "id": "gallery-9",
+    "designId": "desk-lamp",
+    "image": "/images/community/gallery-2.png",
+    "workshop": "Makers Lyon",
+    "city": "Lyon",
+    "maker": "Claire",
+    "title": "Bras articulé"
+  },
+  {
+    "id": "gallery-10",
+    "designId": "wall-shelf",
+    "image": "/images/community/gallery-1.png",
+    "workshop": "Atelier du Filtre",
+    "city": "Nantes",
+    "maker": "Lucas",
+    "title": "Étagère murale"
+  },
+  {
+    "id": "gallery-11",
+    "designId": "wall-shelf",
+    "image": "/images/community/gallery-2.png",
+    "workshop": "MakeICI",
+    "city": "Nantes",
+    "maker": "Amanda",
+    "title": "Montants inclinés"
+  },
+  {
+    "id": "gallery-12",
+    "designId": "ceramic-vase",
+    "image": "/images/community/gallery-1.png",
+    "workshop": "MakeICI",
+    "city": "Nantes",
+    "maker": "Amanda",
+    "title": "Bol en céramique"
+  },
+  {
+    "id": "gallery-13",
+    "designId": "ceramic-vase",
     "image": "/images/community/gallery-2.png",
     "workshop": "Atelier du Filtre",
     "city": "Nantes",

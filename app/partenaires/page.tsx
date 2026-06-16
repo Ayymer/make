@@ -32,8 +32,7 @@ export default function PartnersPage() {
         <div className="flex flex-col gap-4 border-t border-neutral-light pt-8 max-w-[768px]">
           <h2 className="text-large">{fr.partners.becomePartner}</h2>
           <p className="text-medium">{fr.partners.becomePartnerText}</p>
-          <Button variant="outline-dark" href="/contact" className="self-start">
-            <span>→</span>
+          <Button variant="link" href="/contact" className="self-start">
             {fr.careers.cta}
           </Button>
         </div>

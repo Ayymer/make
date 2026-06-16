@@ -30,8 +30,7 @@ export default function AboutPage() {
           <p className="text-medium">{fr.about.why}</p>
         </div>
 
-        <Button variant="outline-dark" href="/catalogue" className="self-start">
-          <span>→</span>
+        <Button variant="link" href="/catalogue" className="self-start">
           {fr.about.cta}
         </Button>
       </div>

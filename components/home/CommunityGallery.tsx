@@ -1,4 +1,6 @@
-import Link from "next/link";
+import { Button } from "@/components/ui/Button";
+import { CommunityCaption } from "@/components/community/CommunityCaption";
+import { CommunitySectionTitle } from "@/components/community/CommunitySectionTitle";
 import { fr } from "@/lib/content/fr";
 import { communityItems } from "@/lib/data";
 import { PAGE_PADDING } from "@/lib/nav";
@@ -6,6 +8,9 @@ import { PAGE_PADDING } from "@/lib/nav";
 interface CommunityGalleryProps {
   preview?: boolean;
 }
+
+const galleryLinkClass =
+  "text-tiny text-bistre shrink-0 hover:text-neutral-darkest transition-colors duration-200";
 
 export function CommunityGallery({ preview = false }: CommunityGalleryProps) {
   const items = preview ? communityItems.slice(0, 2) : communityItems;
@@ -15,7 +20,7 @@ export function CommunityGallery({ preview = false }: CommunityGalleryProps) {
       <section className={`${PAGE_PADDING} w-full pb-12`}>
         <div className="grid grid-cols-3 gap-3 w-full">
           {items.map((item) => (
-            <div key={item.id} className="flex flex-col gap-2">
+            <div key={item.id} className="flex flex-col gap-2 items-start">
               <div className="relative aspect-[4/5] w-full overflow-hidden rounded-[2px]">
                 <img
                   src={item.image}
@@ -24,9 +29,7 @@ export function CommunityGallery({ preview = false }: CommunityGalleryProps) {
                 />
               </div>
               <p className="text-medium">{item.title}</p>
-              <p className="text-tiny text-neutral-light">
-                {fr.galerie.madeAt} {item.workshop}, {item.city} {fr.galerie.by} {item.maker}.
-              </p>
+              <CommunityCaption item={item} />
             </div>
           ))}
         </div>
@@ -38,35 +41,29 @@ export function CommunityGallery({ preview = false }: CommunityGalleryProps) {
     <section className={`${PAGE_PADDING} w-full flex flex-col gap-12 py-20`}>
       <div className="border-t border-neutral-light w-full" />
       <div className="flex flex-col gap-12 w-full">
-        <p className="font-mono-label text-h5 max-w-[640px]">
-          {fr.home.communityTitle}
-        </p>
+        <CommunitySectionTitle />
 
-        <div className="flex gap-20 items-end w-full">
-          <div className="flex gap-3 items-end">
+        <div className="flex gap-20 items-start w-full">
+          <div className="flex gap-3 items-start">
             {items.map((item) => (
-              <div key={item.id} className="flex flex-col items-center gap-2">
-                <div className="relative w-[420px] h-[440px] shrink-0 overflow-hidden rounded-[2px]">
+              <div key={item.id} className="flex flex-col items-start gap-2 w-[420px] shrink-0">
+                <div className="relative h-[440px] w-full overflow-hidden rounded-[2px]">
                   <img
                     src={item.image}
                     alt={item.title}
                     className="absolute inset-0 h-full w-full object-cover"
                   />
                 </div>
-                <p className="text-tiny text-neutral-light text-center">
-                  {fr.galerie.madeAt} {item.workshop}, {item.city} {fr.galerie.by} {item.maker}.
-                </p>
+                <CommunityCaption item={item} />
               </div>
             ))}
           </div>
 
-          <Link
-            href="/galerie"
-            className="text-tiny text-neutral-light flex items-center gap-3 shrink-0 hover:opacity-70 no-underline pb-2"
-          >
-            <span>→</span>
-            {fr.home.communityCta}
-          </Link>
+          <div className="flex h-[440px] items-center shrink-0">
+            <Button variant="link" href="/galerie" className={galleryLinkClass}>
+              {fr.home.communityCta}
+            </Button>
+          </div>
         </div>
       </div>
     </section>
