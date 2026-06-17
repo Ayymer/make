@@ -14,7 +14,7 @@ import {
   workshops,
   getCommunityItemsForDesign,
 } from "@/lib/data";
-import { fr } from "@/lib/content/fr";
+import { fr } from "@/lib/content";
 import { getProductBreadcrumbs } from "@/lib/product-breadcrumbs";
 import { PAGE_PADDING } from "@/lib/nav";
 

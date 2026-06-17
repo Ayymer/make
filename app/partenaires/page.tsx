@@ -2,7 +2,7 @@ import Link from "next/link";
 import { InfoPageLayout } from "@/components/info/InfoPageLayout";
 import { Button } from "@/components/ui/Button";
 import { workshops } from "@/lib/data";
-import { fr } from "@/lib/content/fr";
+import { fr } from "@/lib/content";
 import { PlaceholderImage } from "@/components/ui/PlaceholderImage";
 
 export default function PartnersPage() {

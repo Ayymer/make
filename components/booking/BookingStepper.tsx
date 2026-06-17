@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { fr } from "@/lib/content/fr";
+import { fr } from "@/lib/content";
 import { formatSessionPrice, getDesignById, getWorkshopById, getSlotsForWorkshop } from "@/lib/data";
 import { createBooking } from "@/lib/store/booking";
 import { Button } from "@/components/ui/Button";
@@ -22,7 +22,7 @@ export function BookingStepper({ designId, workshopId }: BookingStepperProps) {
   const [done, setDone] = useState(false);
 
   if (!design || !workshop) {
-    return <p>Design ou atelier introuvable.</p>;
+    return <p>{fr.booking.notFound}</p>;
   }
 
   const selectedSlot = slots.find((s) => s.id === selectedSlotId);
@@ -144,7 +144,7 @@ export function BookingStepper({ designId, workshopId }: BookingStepperProps) {
           <div className="text-medium flex flex-col gap-2">
             <p><strong>{design.name}</strong> — {workshop.name}</p>
             <p>
-              {new Date(selectedSlot.date).toLocaleDateString("fr-FR")} à{" "}
+              {new Date(selectedSlot.date).toLocaleDateString("en-GB")} {fr.booking.at}{" "}
               {selectedSlot.time}
             </p>
             <p className="text-tiny text-bistre-light">

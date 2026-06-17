@@ -2,7 +2,7 @@ import Link from "next/link";
 import { PageShell } from "@/components/layout/PageShell";
 import { PageContainer } from "@/components/layout/PageContainer";
 import { Button } from "@/components/ui/Button";
-import { fr } from "@/lib/content/fr";
+import { fr } from "@/lib/content";
 
 export default async function ComingSoonPage({
   searchParams,
@@ -14,17 +14,17 @@ export default async function ComingSoonPage({
   return (
     <PageShell>
       <PageContainer className="py-32 flex flex-col gap-8 items-start">
-        <h1 className="text-h3">Bientôt disponible</h1>
+        <h1 className="text-h3">{fr.comingSoon.title}</h1>
         <p className="text-medium max-w-[560px]">
           {from
-            ? `La page « ${from} » est en cours de conception.`
-            : "Cette section arrive bientôt."}
+            ? fr.comingSoon.pageMessage.replace("{from}", from)
+            : fr.comingSoon.defaultMessage}
         </p>
         <Button variant="outline" href="/catalogue">
           {fr.home.heroCta}
         </Button>
         <Link href="/" className="text-medium underline">
-          Retour à l&apos;accueil
+          {fr.comingSoon.back}
         </Link>
       </PageContainer>
     </PageShell>

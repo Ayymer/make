@@ -8,7 +8,7 @@ import { ProductCard } from "@/components/catalogue/ProductCard";
 import { CategorySidebar } from "@/components/catalogue/CategorySidebar";
 import { FilterDropdown } from "@/components/catalogue/FilterDropdown";
 import { designs } from "@/lib/data";
-import { fr } from "@/lib/content/fr";
+import { fr } from "@/lib/content";
 import { PAGE_PADDING } from "@/lib/nav";
 import { cn } from "@/lib/utils";
 
@@ -49,7 +49,7 @@ export function CatalogueContent() {
           className="lg:hidden text-large bg-transparent border border-bistre rounded-[2px] px-4 py-2 cursor-pointer text-left w-full"
           aria-expanded={filtersOpen}
         >
-          {filtersOpen ? "Masquer les filtres" : "Filtres et catégories"}
+          {filtersOpen ? fr.catalogue.hideFilters : fr.catalogue.showFilters}
         </button>
 
         <aside

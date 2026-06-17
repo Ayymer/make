@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect } from "react";
-import { fr } from "@/lib/content/fr";
+import { fr } from "@/lib/content";
 import { megaMenuCategories } from "@/lib/data/categories";
 import { designs } from "@/lib/data";
 import { PAGE_PADDING } from "@/lib/nav";
@@ -62,7 +62,7 @@ export function MobileNavOverlay({ open, onClose }: MobileNavOverlayProps) {
           type="button"
           onClick={onClose}
           className="text-large bg-transparent border-0 cursor-pointer p-2 text-celeste-lighter"
-          aria-label="Fermer le menu"
+          aria-label={fr.nav.closeMenu}
         >
           ✕
         </button>

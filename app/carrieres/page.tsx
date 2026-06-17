@@ -1,6 +1,6 @@
 import { InfoPageLayout } from "@/components/info/InfoPageLayout";
 import { Button } from "@/components/ui/Button";
-import { fr } from "@/lib/content/fr";
+import { fr } from "@/lib/content";
 
 export default function CareersPage() {
   return (

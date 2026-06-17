@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Button } from "@/components/ui/Button";
 import { PlaceholderImage } from "@/components/ui/PlaceholderImage";
-import { fr } from "@/lib/content/fr";
+import { fr } from "@/lib/content";
 import { PAGE_PADDING } from "@/lib/nav";
 import { megaMenuCategories } from "@/lib/data/categories";
 import { designs } from "@/lib/data";

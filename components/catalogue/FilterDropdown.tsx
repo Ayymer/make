@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { fr } from "@/lib/content/fr";
+import { fr } from "@/lib/content";
 import { cn } from "@/lib/utils";
 
 interface FilterDropdownProps {

@@ -1,6 +1,6 @@
 import { PageShell } from "@/components/layout/PageShell";
 import { CommunityGallery } from "@/components/home/CommunityGallery";
-import { fr } from "@/lib/content/fr";
+import { fr } from "@/lib/content";
 import { PAGE_PADDING } from "@/lib/nav";
 
 export default function GaleriePage() {

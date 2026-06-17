@@ -1,5 +1,6 @@
 import { PageShell } from "@/components/layout/PageShell";
 import { BookingStepper } from "@/components/booking/BookingStepper";
+import { fr } from "@/lib/content";
 
 export default async function BookingPage({
   searchParams,
@@ -11,9 +12,7 @@ export default async function BookingPage({
   if (!design || !workshop) {
     return (
       <PageShell>
-        <p className="p-16 text-medium">
-          Paramètres manquants. Retournez à un produit pour réserver une séance.
-        </p>
+        <p className="p-16 text-medium">{fr.booking.missingParams}</p>
       </PageShell>
     );
   }

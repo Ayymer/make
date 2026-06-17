@@ -3,7 +3,7 @@
 import { InfoPageLayout } from "@/components/info/InfoPageLayout";
 import { Input } from "@/components/ui/Input";
 import { Button } from "@/components/ui/Button";
-import { fr } from "@/lib/content/fr";
+import { fr } from "@/lib/content";
 
 export default function ContactPage() {
   return (

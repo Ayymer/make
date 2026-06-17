@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/Button";
 import { PlaceholderImage } from "@/components/ui/PlaceholderImage";
-import { fr } from "@/lib/content/fr";
+import { fr } from "@/lib/content";
 import type { DesignStudio } from "@/lib/types";
 
 interface DesignStudioBannerProps {

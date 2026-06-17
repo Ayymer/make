@@ -1,4 +1,4 @@
-import { fr } from "@/lib/content/fr";
+import { fr } from "@/lib/content";
 import type { BreadcrumbItem } from "@/components/ui/Breadcrumb";
 import type { Design } from "@/lib/types";
 

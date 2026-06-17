@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { fr } from "@/lib/content/fr";
+import { fr } from "@/lib/content";
 import { Input } from "@/components/ui/Input";
 import { Button } from "@/components/ui/Button";
 import { PAGE_PADDING } from "@/lib/nav";
@@ -77,7 +77,7 @@ export function Footer() {
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
             <p className="text-base">{fr.footer.copyright}</p>
             <Link
-              href="/coming-soon?from=Crédits"
+              href="/coming-soon?from=Credits"
               className="text-base underline text-celeste-lighter hover:opacity-70"
             >
               {fr.footer.credits}

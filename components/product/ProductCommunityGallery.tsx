@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/Button";
 import { CommunityCaption } from "@/components/community/CommunityCaption";
 import { CommunitySectionTitle } from "@/components/community/CommunitySectionTitle";
 import type { CommunityItem } from "@/lib/data";
-import { fr } from "@/lib/content/fr";
+import { fr } from "@/lib/content";
 
 interface CommunityGalleryOverlayProps {
   items: CommunityItem[];

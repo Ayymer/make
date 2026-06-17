@@ -6,7 +6,7 @@ import { PlaceholderImage } from "@/components/ui/PlaceholderImage";
 import { Button } from "@/components/ui/Button";
 import { getRegisteredDesigns } from "@/lib/store/booking";
 import { getDesignById, getWorkshopById } from "@/lib/data";
-import { fr } from "@/lib/content/fr";
+import { fr } from "@/lib/content";
 import { PAGE_PADDING } from "@/lib/nav";
 import type { RegisteredDesign } from "@/lib/types";
 
@@ -59,7 +59,7 @@ export default function AccountPage() {
                     <div className="flex flex-col gap-2 mt-4">
                       <p className="text-tagline">{fr.account.instructions}</p>
                       <p className="text-tiny text-neutral-light">
-                        {design.materials}. Machines : {design.machines}
+                        {design.materials}. {fr.account.machinesLabel}: {design.machines}
                       </p>
                     </div>
                     <Button

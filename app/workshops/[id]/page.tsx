@@ -4,7 +4,7 @@ import { EquipmentList } from "@/components/workshop/EquipmentList";
 import { PlaceholderImage } from "@/components/ui/PlaceholderImage";
 import { Button } from "@/components/ui/Button";
 import { getWorkshopById } from "@/lib/data";
-import { fr } from "@/lib/content/fr";
+import { fr } from "@/lib/content";
 import { PAGE_PADDING } from "@/lib/nav";
 
 export default async function WorkshopPage({

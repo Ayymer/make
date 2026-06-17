@@ -6,7 +6,7 @@
     "workshop": "MakeICI",
     "city": "Nantes",
     "maker": "Amanda",
-    "title": "Table d'appoint en hêtre"
+    "title": "Beech side table"
   },
   {
     "id": "gallery-2",
@@ -15,7 +15,7 @@
     "workshop": "MakeICI",
     "city": "Nantes",
     "maker": "Amanda",
-    "title": "Variante chêne clair"
+    "title": "Light oak variant"
   },
   {
     "id": "gallery-3",
@@ -24,7 +24,7 @@
     "workshop": "Atelier du Filtre",
     "city": "Nantes",
     "maker": "Lucas",
-    "title": "Console en chêne"
+    "title": "Oak console"
   },
   {
     "id": "gallery-4",
@@ -33,7 +33,7 @@
     "workshop": "La Fabrique du Marais",
     "city": "Paris",
     "maker": "Sarah",
-    "title": "Table basse modulaire"
+    "title": "Modular coffee table"
   },
   {
     "id": "gallery-5",
@@ -42,7 +42,7 @@
     "workshop": "Makers Lyon",
     "city": "Lyon",
     "maker": "Thomas",
-    "title": "Finition huile de lin"
+    "title": "Linseed oil finish"
   },
   {
     "id": "gallery-6",
@@ -51,7 +51,7 @@
     "workshop": "Atelier du Filtre",
     "city": "Nantes",
     "maker": "Élise",
-    "title": "Connecteurs laiton"
+    "title": "Brass connectors"
   },
   {
     "id": "gallery-7",
@@ -60,7 +60,7 @@
     "workshop": "MakeICI",
     "city": "Nantes",
     "maker": "Amanda",
-    "title": "Lampe de bureau"
+    "title": "Desk lamp"
   },
   {
     "id": "gallery-8",
@@ -69,7 +69,7 @@
     "workshop": "La Fabrique du Marais",
     "city": "Paris",
     "maker": "Marc",
-    "title": "Base béton poli"
+    "title": "Polished concrete base"
   },
   {
     "id": "gallery-9",
@@ -78,7 +78,7 @@
     "workshop": "Makers Lyon",
     "city": "Lyon",
     "maker": "Claire",
-    "title": "Bras articulé"
+    "title": "Articulated arm"
   },
   {
     "id": "gallery-10",
@@ -87,7 +87,7 @@
     "workshop": "Atelier du Filtre",
     "city": "Nantes",
     "maker": "Lucas",
-    "title": "Étagère murale"
+    "title": "Wall shelf"
   },
   {
     "id": "gallery-11",
@@ -96,7 +96,7 @@
     "workshop": "MakeICI",
     "city": "Nantes",
     "maker": "Amanda",
-    "title": "Montants inclinés"
+    "title": "Angled uprights"
   },
   {
     "id": "gallery-12",
@@ -105,7 +105,7 @@
     "workshop": "MakeICI",
     "city": "Nantes",
     "maker": "Amanda",
-    "title": "Bol en céramique"
+    "title": "Ceramic bowl"
   },
   {
     "id": "gallery-13",
@@ -114,6 +114,6 @@
     "workshop": "Atelier du Filtre",
     "city": "Nantes",
     "maker": "Élise",
-    "title": "Vase grès"
+    "title": "Stoneware vase"
   }
 ]

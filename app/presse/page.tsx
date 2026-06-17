@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { InfoPageLayout } from "@/components/info/InfoPageLayout";
-import { fr } from "@/lib/content/fr";
+import { fr } from "@/lib/content";
 
 export default function PressPage() {
   return (

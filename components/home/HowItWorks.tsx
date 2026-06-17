@@ -1,4 +1,4 @@
-import { fr } from "@/lib/content/fr";
+import { fr } from "@/lib/content";
 import { PlaceholderImage } from "@/components/ui/PlaceholderImage";
 import { PAGE_PADDING } from "@/lib/nav";
 
@@ -45,10 +45,10 @@ export function HowItWorks() {
                 </div>
                 <div className="flex flex-1 min-w-0">
                   <div className="flex-1 min-w-0 py-1.5">
-                    <p className={tableHeaderLabel}>étapes</p>
+                    <p className={tableHeaderLabel}>{fr.home.howItWorksStepsLabel}</p>
                   </div>
                   <div className="flex-1 min-w-0 py-1.5">
-                    <p className={tableHeaderLabel}>details</p>
+                    <p className={tableHeaderLabel}>{fr.home.howItWorksDetailsLabel}</p>
                   </div>
                 </div>
                 <div className="w-[350px] shrink-0 py-1.5" aria-hidden />

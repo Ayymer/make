@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { fr } from "@/lib/content/fr";
+import { fr } from "@/lib/content";
 
 interface InfoMenuProps {
   alignLeft: number;

@@ -21,9 +21,9 @@ const cinetypeLight = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Make — Fabriquer n'a jamais été aussi simple",
+  title: "Make — Making things has never been easier",
   description:
-    "Marketplace de designs open source pour fabriquer vos objets dans des ateliers près de chez vous.",
+    "Open-source design marketplace to make your objects in workshops near you.",
 };
 
 export default function RootLayout({
@@ -33,7 +33,7 @@ export default function RootLayout({
 }>) {
   return (
     <html
-      lang="fr"
+      lang="en"
       className={`${cinetype.variable} ${cinetypeMono.variable} ${cinetypeLight.variable} h-full antialiased`}
     >
       <body className="min-h-full">{children}</body>

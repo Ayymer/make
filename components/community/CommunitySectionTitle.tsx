@@ -1,4 +1,4 @@
-import { fr } from "@/lib/content/fr";
+import { fr } from "@/lib/content";
 
 export function CommunitySectionTitle() {
   return (

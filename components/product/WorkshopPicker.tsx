@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import type { Workshop } from "@/lib/types";
-import { fr } from "@/lib/content/fr";
+import { fr } from "@/lib/content";
 import {
   formatSessionPrice,
   getSlotCountForWorkshop,

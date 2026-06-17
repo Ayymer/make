@@ -1,5 +1,5 @@
 import { InfoPageLayout } from "@/components/info/InfoPageLayout";
-import { fr } from "@/lib/content/fr";
+import { fr } from "@/lib/content";
 
 export default function FaqPage() {
   return (

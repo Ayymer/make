@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/Button";
 import { CommunityCaption } from "@/components/community/CommunityCaption";
 import { CommunitySectionTitle } from "@/components/community/CommunitySectionTitle";
-import { fr } from "@/lib/content/fr";
+import { fr } from "@/lib/content";
 import { communityItems } from "@/lib/data";
 import { PAGE_PADDING } from "@/lib/nav";
 

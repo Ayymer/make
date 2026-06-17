@@ -10,58 +10,58 @@ export interface CategoryGroup {
 }
 
 export const mainCategories = [
-  { label: "Tous", value: "Tous", href: "/catalogue" },
-  { label: "Mobilier", value: "Mobilier", href: "/catalogue?cat=Mobilier" },
-  { label: "Éclairage", value: "Éclairage", href: "/catalogue?cat=Éclairage" },
-  { label: "Décoration", value: "Décoration", href: "/catalogue?cat=Décoration" },
-  { label: "Rangement", value: "Rangement", href: "/catalogue?cat=Rangement" },
-  { label: "Accessoires", value: "Accessoires", href: "/catalogue?cat=Accessoires" },
+  { label: "All", value: "All", href: "/catalogue" },
+  { label: "Furniture", value: "Furniture", href: "/catalogue?cat=Furniture" },
+  { label: "Lighting", value: "Lighting", href: "/catalogue?cat=Lighting" },
+  { label: "Decor", value: "Decor", href: "/catalogue?cat=Decor" },
+  { label: "Storage", value: "Storage", href: "/catalogue?cat=Storage" },
+  { label: "Accessories", value: "Accessories", href: "/catalogue?cat=Accessories" },
 ] as const;
 
 export const megaMenuCategories: CategoryGroup[] = [
   {
-    label: "Mobilier",
-    href: "/catalogue?cat=Mobilier",
+    label: "Furniture",
+    href: "/catalogue?cat=Furniture",
     subcategories: [
-      { label: "Tables", href: "/catalogue?cat=Mobilier&sub=Tables" },
-      { label: "Sièges", href: "/catalogue?cat=Mobilier&sub=Sièges" },
-      { label: "Consoles", href: "/catalogue?cat=Mobilier&sub=Consoles" },
-      { label: "Rangements", href: "/catalogue?cat=Mobilier&sub=Rangements" },
+      { label: "Tables", href: "/catalogue?cat=Furniture&sub=Tables" },
+      { label: "Seating", href: "/catalogue?cat=Furniture&sub=Seating" },
+      { label: "Consoles", href: "/catalogue?cat=Furniture&sub=Consoles" },
+      { label: "Storage units", href: "/catalogue?cat=Furniture&sub=Storage units" },
     ],
   },
   {
-    label: "Éclairage",
-    href: "/catalogue?cat=Éclairage",
+    label: "Lighting",
+    href: "/catalogue?cat=Lighting",
     subcategories: [
-      { label: "Suspensions", href: "/catalogue?cat=Éclairage&sub=Suspensions" },
-      { label: "Lampes de bureau", href: "/catalogue?cat=Éclairage&sub=Lampes de bureau" },
-      { label: "Appliques", href: "/catalogue?cat=Éclairage&sub=Appliques" },
+      { label: "Pendant lights", href: "/catalogue?cat=Lighting&sub=Pendant lights" },
+      { label: "Desk lamps", href: "/catalogue?cat=Lighting&sub=Desk lamps" },
+      { label: "Wall lights", href: "/catalogue?cat=Lighting&sub=Wall lights" },
     ],
   },
   {
-    label: "Décoration",
-    href: "/catalogue?cat=Décoration",
+    label: "Decor",
+    href: "/catalogue?cat=Decor",
     subcategories: [
-      { label: "Céramique", href: "/catalogue?cat=Décoration&sub=Céramique" },
-      { label: "Textile", href: "/catalogue?cat=Décoration&sub=Textile" },
-      { label: "Miroirs", href: "/catalogue?cat=Décoration&sub=Miroirs" },
-      { label: "Accessoires muraux", href: "/catalogue?cat=Décoration&sub=Accessoires muraux" },
+      { label: "Ceramics", href: "/catalogue?cat=Decor&sub=Ceramics" },
+      { label: "Textile", href: "/catalogue?cat=Decor&sub=Textile" },
+      { label: "Mirrors", href: "/catalogue?cat=Decor&sub=Mirrors" },
+      { label: "Wall accessories", href: "/catalogue?cat=Decor&sub=Wall accessories" },
     ],
   },
   {
-    label: "Rangement",
-    href: "/catalogue?cat=Rangement",
+    label: "Storage",
+    href: "/catalogue?cat=Storage",
     subcategories: [
-      { label: "Étagères", href: "/catalogue?cat=Rangement&sub=Étagères" },
-      { label: "Caissons", href: "/catalogue?cat=Rangement&sub=Caissons" },
-      { label: "Panneaux", href: "/catalogue?cat=Rangement&sub=Panneaux" },
+      { label: "Shelves", href: "/catalogue?cat=Storage&sub=Shelves" },
+      { label: "Cabinets", href: "/catalogue?cat=Storage&sub=Cabinets" },
+      { label: "Panels", href: "/catalogue?cat=Storage&sub=Panels" },
     ],
   },
   {
-    label: "Accessoires",
-    href: "/catalogue?cat=Accessoires",
+    label: "Accessories",
+    href: "/catalogue?cat=Accessories",
     subcategories: [
-      { label: "Organisation", href: "/catalogue?cat=Accessoires&sub=Organisation" },
+      { label: "Organization", href: "/catalogue?cat=Accessories&sub=Organization" },
     ],
   },
 ];

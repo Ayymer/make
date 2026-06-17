@@ -6,7 +6,7 @@ import { HeroLoop } from "@/components/home/HeroLoop";
 import { HowItWorks } from "@/components/home/HowItWorks";
 import { CommunityGallery } from "@/components/home/CommunityGallery";
 import { designs } from "@/lib/data";
-import { fr } from "@/lib/content/fr";
+import { fr } from "@/lib/content";
 import { PAGE_PADDING } from "@/lib/nav";
 
 export default function HomePage() {

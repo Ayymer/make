@@ -7,32 +7,32 @@
     "phone": "+33 1 78 69 67 90",
     "email": "contact@atelierdufiltre.fr",
     "hours": [
-      "Lundi : 9h30 – 18h",
-      "Mardi : 9h30 – 18h",
-      "Mercredi : 9h30 – 18h",
-      "Jeudi : 9h30 – 20h",
-      "Vendredi : 9h30 – 18h",
-      "Samedi : 10h – 17h"
+      "Monday: 9:30 AM – 6 PM",
+      "Tuesday: 9:30 AM – 6 PM",
+      "Wednesday: 9:30 AM – 6 PM",
+      "Thursday: 9:30 AM – 8 PM",
+      "Friday: 9:30 AM – 6 PM",
+      "Saturday: 10 AM – 5 PM"
     ],
     "image": "/images/workshops/atelier-nantes.jpg",
-    "description": "Atelier partagé de 400 m² au centre de Nantes. Bois, métal et céramique. Accompagnement par des artisans pour vos premiers pas en fabrication.",
+    "description": "400 m² shared workshop in central Nantes. Wood, metal, and ceramics. Guidance from craftspeople for your first steps in fabrication.",
     "sessionPrice": 45,
     "equipment": [
       {
-        "name": "Scie à ruban",
-        "description": "Découpe de pièces jusqu'à 30 cm de hauteur."
+        "name": "Band saw",
+        "description": "Cutting pieces up to 30 cm in height."
       },
       {
-        "name": "Fraiseuse CNC",
-        "description": "Table 120 × 80 cm, idéale pour pièces de mobilier."
+        "name": "CNC mill",
+        "description": "120 × 80 cm table, ideal for furniture parts."
       },
       {
-        "name": "Tour à céramique",
-        "description": "2 tours disponibles, four de cuisson 900 °C."
+        "name": "Pottery wheel",
+        "description": "2 wheels available, 900 °C kiln."
       },
       {
-        "name": "Poste de soudure",
-        "description": "MIG et TIG pour acier et aluminium."
+        "name": "Welding station",
+        "description": "MIG and TIG for steel and aluminium."
       }
     ]
   },
@@ -44,33 +44,33 @@
     "phone": "+33 1 42 78 12 45",
     "email": "bonjour@fabriquemarais.fr",
     "hours": [
-      "Lundi : fermé",
-      "Mardi : 10h – 19h",
-      "Mercredi : 10h – 19h",
-      "Jeudi : 10h – 21h",
-      "Vendredi : 10h – 19h",
-      "Samedi : 11h – 18h"
+      "Monday: closed",
+      "Tuesday: 10 AM – 7 PM",
+      "Wednesday: 10 AM – 7 PM",
+      "Thursday: 10 AM – 9 PM",
+      "Friday: 10 AM – 7 PM",
+      "Saturday: 11 AM – 6 PM"
     ],
     "image": "/images/workshops/fabrique-paris.jpg",
-    "description": "Espace de fabrication ouvert aux créateurs et designers. Machines professionnelles et zone d'assemblage lumineuse.",
+    "description": "Fabrication space open to creators and designers. Professional machines and a bright assembly area.",
     "sessionPrice": 55,
-    "sessionPriceNote": "Tarif Paris — atelier équipé machines pro",
+    "sessionPriceNote": "Paris rate — pro-equipment workshop",
     "equipment": [
       {
-        "name": "Scie à format",
-        "description": "Découpe précise de panneaux et contreplaqués."
+        "name": "Panel saw",
+        "description": "Precise cutting of panels and plywood."
       },
       {
-        "name": "Défonceuse sur table",
-        "description": "Rainures, feuillures et assemblages."
+        "name": "Router table",
+        "description": "Grooves, dados, and joinery."
       },
       {
-        "name": "Presse plieuse",
-        "description": "Pliage de tôle jusqu'à 2 mm."
+        "name": "Press brake",
+        "description": "Sheet metal bending up to 2 mm."
       },
       {
-        "name": "Découpe laser",
-        "description": "Bois, acrylique et cuir — zone 60 × 40 cm."
+        "name": "Laser cutter",
+        "description": "Wood, acrylic, and leather — 60 × 40 cm bed."
       }
     ]
   },
@@ -82,32 +82,32 @@
     "phone": "+33 4 78 42 33 11",
     "email": "hello@makerslyon.fr",
     "hours": [
-      "Lundi : 9h – 18h",
-      "Mardi : 9h – 18h",
-      "Mercredi : 9h – 18h",
-      "Jeudi : 9h – 20h",
-      "Vendredi : 9h – 18h",
-      "Samedi : 10h – 16h"
+      "Monday: 9 AM – 6 PM",
+      "Tuesday: 9 AM – 6 PM",
+      "Wednesday: 9 AM – 6 PM",
+      "Thursday: 9 AM – 8 PM",
+      "Friday: 9 AM – 6 PM",
+      "Saturday: 10 AM – 4 PM"
     ],
     "image": "/images/workshops/makers-lyon.jpg",
-    "description": "Fab lab et atelier bois au bord du Rhône. Idéal pour les projets de mobilier et d'éclairage sur mesure.",
+    "description": "Fab lab and wood workshop on the Rhône. Ideal for custom furniture and lighting projects.",
     "sessionPrice": 45,
     "equipment": [
       {
-        "name": "Scie circulaire sur table",
-        "description": "Découpe de grandes pièces de bois massif."
+        "name": "Table saw",
+        "description": "Cutting large solid wood pieces."
       },
       {
-        "name": "Raboteuse-dégauchisseuse",
-        "description": "Préparation des planches avant assemblage."
+        "name": "Thickness planer",
+        "description": "Preparing boards before assembly."
       },
       {
-        "name": "Perceuse à colonne",
-        "description": "Perçages répétitifs et précis."
+        "name": "Pillar drill",
+        "description": "Repeatable, precise drilling."
       },
       {
-        "name": "Ponceuse à bande",
-        "description": "Finition des surfaces avant traitement."
+        "name": "Belt sander",
+        "description": "Surface finishing before treatment."
       }
     ]
   }

@@ -1,5 +1,5 @@
 import type { CommunityItem } from "@/lib/data";
-import { fr } from "@/lib/content/fr";
+import { fr } from "@/lib/content";
 
 export function CommunityCaption({ item }: { item: CommunityItem }) {
   return (

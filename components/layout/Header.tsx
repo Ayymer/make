@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import { fr } from "@/lib/content/fr";
+import { fr } from "@/lib/content";
 import { cn } from "@/lib/utils";
 import { PAGE_PADDING } from "@/lib/nav";
 import { comingSoonHref } from "@/lib/routes";
